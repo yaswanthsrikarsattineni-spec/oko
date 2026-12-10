@@ -1,0 +1,87 @@
+profile_name: synthetic_v0_stress
+# Stress benchmark for the study's primary endpoint.
+# Same physical layer as synthetic_v0; different workload.
+# Every value is illustrative synthetic, not measured.
+#
+# Revision 3 (Stage 6.6):
+#   Reward normalized to seconds; per-stream Lyapunov queue activated.
+#   ALPHA and Lyapunov scale are config knobs so Stage 7 can ablate without code change.
+
+open:
+  # ---- Ward RIS aperture (unchanged) ----
+  panel_width_m: 1.0
+  panel_height_m: 1.0
+
+  # ---- RIS grid (unchanged) ----
+  panel_elements_x: 4
+  panel_elements_z: 4
+  panel_element_spacing_m: 0.05
+  panel_reflection_coeff: 0.8
+  panel_phase_alphabet: 4
+  panel_codebook_size: 16
+
+  # ---- Carriers (unchanged) ----
+  carrier_2p4_ghz_hz: 2.437e9
+  carrier_5_ghz_hz: 5.180e9
+  bandwidth_2p4_mhz: 20.0
+  bandwidth_5_mhz: 20.0
+
+  # ---- EIRP, antenna gains (unchanged) ----
+  ap_eirp_2p4_dbm: 20.0
+  ap_eirp_5_dbm: 18.0
+  gw_eirp_5_dbm: 14.0
+  gw_antenna_gain_db: 2.0
+
+  # ---- Propagation (unchanged) ----
+  path_loss_exponent: 2.0
+  path_loss_ref_distance_m: 1.0
+  blocker_attenuation_db: 20.0
+
+  # ---- Noise (unchanged) ----
+  noise_figure_db: 6.0
+
+  # ---- Rectenna curve (unchanged) ----
+  rectenna_sensitivity_w: 1.0e-5
+  rectenna_saturation_w: 1.0e-3
+  rectenna_max_efficiency: 0.3
+  rectenna_linear_gain: 2.0
+
+  # ---- Battery (unchanged) ----
+  battery_capacity_j: 0.5
+  battery_cold_start_j: 0.05
+  battery_leakage_w: 1.0e-6
+
+  # ---- Model choices (unchanged) ----
+  mac_model: simple
+  detector_model: synthetic
+  ris_control: static
+
+  # ---- Planning / routing (unchanged) ----
+  planning_epoch_ms: 50.0
+  routine_sample_interval_ms: 100.0
+  trigger_airtime_us: 50
+  ack_airtime_us: 20
+  mac_max_retries: 3
+  mac_backoff_base_us: 200
+  backhaul_delay_us: 1000
+  server_receipt_delay_us: 500
+
+  # ---- Stress workload (unchanged from revision 2) ----
+  env_events_per_episode: 200
+  env_burst_size: 8
+  env_burst_localize: true
+  env_alert_deadline_us: 200000
+  env_blocked_event_fraction: 0.2
+  env_grant_options: [1, 2, 4, 8]
+
+  # ---- Reward / Lyapunov (Stage 6.6, NEW) ----
+  # ALPHA per second of staleness growth. Alert term (typically ~0.8/epoch)
+  # dominates constraint term (ALPHA * 0.03s * 1 ~= 0.03) ~25:1 at random init.
+  env_alpha_staleness_per_second: 1.0
+  # Weight of the mean per-stream Lyapunov penalty in the reward.
+  # ~0.2 per epoch when streams are badly over budget; near zero when fresh.
+  env_lyapunov_scale: 0.1
+  # Per-stream Z grows if v_i > delta, shrinks if v_i < delta.
+  env_lyapunov_delta: 0.1
+  # Cap on Z to prevent unbounded growth during early exploration.
+  env_lyapunov_z_max: 10.0

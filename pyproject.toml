@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wardrl"
+version = "0.1.0"
+description = "Wireless-powered patient-monitoring ward research simulator (stage 1)"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "numpy==1.26.4",
+  "scipy==1.14.1",
+  "matplotlib==3.9.2",
+  "PyYAML==6.0.2",
+  "pydantic==2.10.3",
+  "pandas==2.2.3",
+  "pyarrow==18.1.0",
+  "duckdb==1.1.3",
+  "gymnasium==1.0.0",
+  "pettingzoo==1.24.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.3"]
+
+[project.scripts]
+wardrl = "wardrl.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["wardrl*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"

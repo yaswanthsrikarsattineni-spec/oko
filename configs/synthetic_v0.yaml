@@ -1,0 +1,62 @@
+profile_name: synthetic_v0
+# All values under `open:` are ILLUSTRATIVE synthetic defaults. Any publication
+# claim requiring a measured value must replace them and report a sensitivity.
+
+open:
+  # ---- Ward RIS aperture (Stage 1) ----
+  panel_width_m: 1.0
+  panel_height_m: 1.0
+
+  # ---- RIS element grid, codebook (Stage 2) ----
+  panel_elements_x: 4
+  panel_elements_z: 4
+  panel_element_spacing_m: 0.05
+  panel_reflection_coeff: 0.8
+  panel_phase_alphabet: 4
+  panel_codebook_size: 16
+
+  # ---- Carriers, bandwidth (Stage 2) ----
+  carrier_2p4_ghz_hz: 2.437e9
+  carrier_5_ghz_hz: 5.180e9
+  bandwidth_2p4_mhz: 20.0
+  bandwidth_5_mhz: 20.0
+
+  # ---- EIRP, antenna gains (Stage 2) ----
+  ap_eirp_2p4_dbm: 20.0
+  ap_eirp_5_dbm: 18.0
+  gw_eirp_5_dbm: 14.0
+  gw_antenna_gain_db: 2.0
+
+  # ---- Propagation (Stage 2) ----
+  path_loss_exponent: 2.0
+  path_loss_ref_distance_m: 1.0
+  blocker_attenuation_db: 20.0
+
+  # ---- Noise (Stage 2) ----
+  noise_figure_db: 6.0
+
+  # ---- Rectenna nonlinear curve (Stage 2) ----
+  rectenna_sensitivity_w: 1.0e-5
+  rectenna_saturation_w: 1.0e-3
+  rectenna_max_efficiency: 0.3
+  rectenna_linear_gain: 2.0
+
+  # ---- Battery (Stage 2) ----
+  battery_capacity_j: 0.5
+  battery_cold_start_j: 0.05
+  battery_leakage_w: 1.0e-6
+
+  # ---- Stage 3: declared model choices ----
+  mac_model: simple
+  detector_model: synthetic
+  ris_control: static
+
+  # ---- Stage 3: planning / routing ----
+  planning_epoch_ms: 50.0
+  routine_sample_interval_ms: 100.0
+  trigger_airtime_us: 50
+  ack_airtime_us: 20
+  mac_max_retries: 3
+  mac_backoff_base_us: 200
+  backhaul_delay_us: 1000
+  server_receipt_delay_us: 500

@@ -1,0 +1,31 @@
+# Patient-disjoint splits and full-run profile.
+# Split is by patient: events fire only on patients in the active split.
+# Routine traffic still flows from all 30 patients.
+
+splits:
+  train_patients: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  val_patients:   [19, 20, 21, 22, 23, 24]
+  test_patients:  [25, 26, 27, 28, 29, 30]
+
+seeds:
+  train: [10, 11, 12, 13, 14]
+  val:   [100, 101, 102]
+  test:  [200, 201, 202]
+
+# Evaluation uses held-out patients and held-out seeds.
+# Every episode draws from one (seed, episode_idx) pair via env.reset(seed*1000+ep_idx).
+eval:
+  seeds: [200, 201, 202]
+  patients: [25, 26, 27, 28, 29, 30]
+  episodes_per_seed: 2
+
+profiles:
+  full_v1:
+    name: full_v1
+    rollout_steps: 200
+    updates: 500
+    minibatch_size: 16
+    ppo_epochs: 2
+    save_every: 10
+    split_key: train_patients
+    wall_clock_budget_s: 21600
