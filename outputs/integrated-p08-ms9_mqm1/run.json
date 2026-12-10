@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "seed": 42,
+  "fixture": {
+    "profile": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+    "seed": 42,
+    "event": {
+      "event_id": 1,
+      "patient_id": 8,
+      "stream_id": 30,
+      "onset_us": 100000,
+      "deadline_us": 300000
+    },
+    "blocker": {
+      "lo": [
+        9.8,
+        3.5,
+        0.0
+      ],
+      "hi": [
+        10.2,
+        3.8,
+        2.5
+      ]
+    },
+    "initial_patient8_j": 0.2,
+    "epochs": 4,
+    "charge_fraction": 0.5,
+    "panel_code": 0
+  },
+  "config_hash": "ba5f223b6014a72a72205a446fd0e95442ebafefa8ab61635f71253a472de046",
+  "sources": {
+    "radio.py": "d7d01df241570f3159d885edea12a3f3861539bfbc5ed66018346ccfe759e175",
+    "metrics.py": "711724163d84c851d29f029f5577135ecbf571667a1c75cfe7bc2e31a2f942cb",
+    "fixture.py": "783739553b32687e5dbc61c380e1d795c0d395a6f69ac32916f1ef74b5b84c1b",
+    "sim.py": "f23264e6148b2381509fbec701b229a6b8b5eafff4da2475192f5052a68a3245",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

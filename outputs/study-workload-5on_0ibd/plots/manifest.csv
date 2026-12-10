@@ -1,0 +1,3 @@
+file,command,source,config_hash,seed,arm,uncertainty
+workload_comparison.png,python -m wardrl.research.figures workload outputs/study-workload-5on_0ibd,../events.csv,d6a93107f5edbd5e1450cc48133d4ef64010280ce30ff1b8f42262eb8c832002,4200..4231,A B C D,no error bars; descriptive
+workload_comparison.pdf,python -m wardrl.research.figures workload outputs/study-workload-5on_0ibd,../events.csv,d6a93107f5edbd5e1450cc48133d4ef64010280ce30ff1b8f42262eb8c832002,4200..4231,A B C D,no error bars; descriptive

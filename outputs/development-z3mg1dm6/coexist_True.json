@@ -1,0 +1,699 @@
+[
+  {
+    "time_us": 0,
+    "kind": "intent_sent",
+    "dst": 2,
+    "bytes": 16,
+    "sender": 1,
+    "timestamp_us": 0,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 0,
+    "kind": "intent_sent",
+    "dst": 3,
+    "bytes": 16,
+    "sender": 1,
+    "timestamp_us": 0,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 0,
+    "kind": "intent_sent",
+    "dst": 1,
+    "bytes": 16,
+    "sender": 2,
+    "timestamp_us": 0,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 0,
+    "kind": "intent_sent",
+    "dst": 3,
+    "bytes": 16,
+    "sender": 2,
+    "timestamp_us": 0,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 0,
+    "kind": "intent_sent",
+    "dst": 1,
+    "bytes": 16,
+    "sender": 3,
+    "timestamp_us": 0,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 0,
+    "kind": "intent_sent",
+    "dst": 2,
+    "bytes": 16,
+    "sender": 3,
+    "timestamp_us": 0,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 1000,
+    "kind": "intent_received",
+    "dst": 2,
+    "sender": 1,
+    "timestamp_us": 0,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 1000,
+    "kind": "intent_received",
+    "dst": 3,
+    "sender": 1,
+    "timestamp_us": 0,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 1000,
+    "kind": "intent_received",
+    "dst": 1,
+    "sender": 2,
+    "timestamp_us": 0,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 1000,
+    "kind": "intent_received",
+    "dst": 3,
+    "sender": 2,
+    "timestamp_us": 0,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 1000,
+    "kind": "intent_received",
+    "dst": 1,
+    "sender": 3,
+    "timestamp_us": 0,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 1000,
+    "kind": "intent_received",
+    "dst": 2,
+    "sender": 3,
+    "timestamp_us": 0,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 50000,
+    "kind": "decision",
+    "ap": 1,
+    "intended": [],
+    "actual": [],
+    "peer_senders": [
+      2,
+      3
+    ]
+  },
+  {
+    "time_us": 50000,
+    "kind": "intent_sent",
+    "dst": 2,
+    "bytes": 16,
+    "sender": 1,
+    "timestamp_us": 50000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 50000,
+    "kind": "intent_sent",
+    "dst": 3,
+    "bytes": 16,
+    "sender": 1,
+    "timestamp_us": 50000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 50000,
+    "kind": "decision",
+    "ap": 2,
+    "intended": [],
+    "actual": [],
+    "peer_senders": [
+      1,
+      3
+    ]
+  },
+  {
+    "time_us": 50000,
+    "kind": "intent_sent",
+    "dst": 1,
+    "bytes": 16,
+    "sender": 2,
+    "timestamp_us": 50000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 50000,
+    "kind": "intent_sent",
+    "dst": 3,
+    "bytes": 16,
+    "sender": 2,
+    "timestamp_us": 50000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 50000,
+    "kind": "decision",
+    "ap": 3,
+    "intended": [],
+    "actual": [],
+    "peer_senders": [
+      1,
+      2
+    ]
+  },
+  {
+    "time_us": 50000,
+    "kind": "intent_sent",
+    "dst": 1,
+    "bytes": 16,
+    "sender": 3,
+    "timestamp_us": 50000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 50000,
+    "kind": "intent_sent",
+    "dst": 2,
+    "bytes": 16,
+    "sender": 3,
+    "timestamp_us": 50000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 51000,
+    "kind": "intent_received",
+    "dst": 2,
+    "sender": 1,
+    "timestamp_us": 50000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 51000,
+    "kind": "intent_received",
+    "dst": 3,
+    "sender": 1,
+    "timestamp_us": 50000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 51000,
+    "kind": "intent_received",
+    "dst": 1,
+    "sender": 2,
+    "timestamp_us": 50000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 51000,
+    "kind": "intent_received",
+    "dst": 3,
+    "sender": 2,
+    "timestamp_us": 50000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 51000,
+    "kind": "intent_received",
+    "dst": 1,
+    "sender": 3,
+    "timestamp_us": 50000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 51000,
+    "kind": "intent_received",
+    "dst": 2,
+    "sender": 3,
+    "timestamp_us": 50000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 100000,
+    "kind": "local_detection",
+    "pid": 8,
+    "event": 1,
+    "message_id": 31
+  },
+  {
+    "time_us": 100000,
+    "kind": "decision",
+    "ap": 1,
+    "intended": [],
+    "actual": [],
+    "peer_senders": [
+      2,
+      3
+    ]
+  },
+  {
+    "time_us": 100000,
+    "kind": "intent_sent",
+    "dst": 2,
+    "bytes": 16,
+    "sender": 1,
+    "timestamp_us": 100000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 100000,
+    "kind": "intent_sent",
+    "dst": 3,
+    "bytes": 16,
+    "sender": 1,
+    "timestamp_us": 100000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 100000,
+    "kind": "decision",
+    "ap": 2,
+    "intended": [],
+    "actual": [],
+    "peer_senders": [
+      1,
+      3
+    ]
+  },
+  {
+    "time_us": 100000,
+    "kind": "intent_sent",
+    "dst": 1,
+    "bytes": 16,
+    "sender": 2,
+    "timestamp_us": 100000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 100000,
+    "kind": "intent_sent",
+    "dst": 3,
+    "bytes": 16,
+    "sender": 2,
+    "timestamp_us": 100000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 100000,
+    "kind": "decision",
+    "ap": 3,
+    "intended": [
+      0,
+      0,
+      11
+    ],
+    "actual": [
+      11
+    ],
+    "peer_senders": [
+      1,
+      2
+    ]
+  },
+  {
+    "time_us": 100000,
+    "kind": "intent_sent",
+    "dst": 1,
+    "bytes": 16,
+    "sender": 3,
+    "timestamp_us": 100000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 100000,
+    "kind": "intent_sent",
+    "dst": 2,
+    "bytes": 16,
+    "sender": 3,
+    "timestamp_us": 100000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 100050,
+    "kind": "grant",
+    "ap": 3,
+    "pid": 11,
+    "priority": false,
+    "control_us": 50,
+    "allocated_bandwidth_hz": 20000000.0,
+    "ap_tx_j": 3.1547867224009665e-06
+  },
+  {
+    "time_us": 100050,
+    "kind": "radio",
+    "pid": 11,
+    "ap": 3,
+    "purpose": "control",
+    "rx_w": 1.1565457765206225e-07,
+    "interference_w": 0,
+    "sinr": 362786.86171376816,
+    "success_probability": 1.0,
+    "draw": 0.8265484679812003,
+    "decoded": true,
+    "airtime_us": 50,
+    "bits": 64,
+    "bandwidth_hz": 20000000.0,
+    "first_unit": 0
+  },
+  {
+    "time_us": 100100,
+    "kind": "radio",
+    "pid": 11,
+    "ap": 3,
+    "purpose": "scheduled",
+    "rx_w": 4.604291667062222e-08,
+    "interference_w": 0.0,
+    "sinr": 144428.05103085106,
+    "success_probability": 1.0,
+    "draw": 0.7302107481532386,
+    "decoded": true,
+    "airtime_us": 512,
+    "bits": 512,
+    "bandwidth_hz": 20000000.0,
+    "first_unit": 0
+  },
+  {
+    "time_us": 100612,
+    "kind": "ap_decode",
+    "ap": 3,
+    "pid": 11,
+    "message_id": 42,
+    "report_age_us": 612
+  },
+  {
+    "time_us": 100612,
+    "kind": "radio",
+    "pid": 11,
+    "ap": 3,
+    "purpose": "ack",
+    "rx_w": 1.1565457765206225e-07,
+    "interference_w": 0,
+    "sinr": 362786.86171376816,
+    "success_probability": 1.0,
+    "draw": 0.5324493182780566,
+    "decoded": true,
+    "airtime_us": 20,
+    "bits": 32,
+    "bandwidth_hz": 20000000.0,
+    "first_unit": 0
+  },
+  {
+    "time_us": 101000,
+    "kind": "intent_received",
+    "dst": 2,
+    "sender": 1,
+    "timestamp_us": 100000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 101000,
+    "kind": "intent_received",
+    "dst": 3,
+    "sender": 1,
+    "timestamp_us": 100000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 101000,
+    "kind": "intent_received",
+    "dst": 1,
+    "sender": 2,
+    "timestamp_us": 100000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 101000,
+    "kind": "intent_received",
+    "dst": 3,
+    "sender": 2,
+    "timestamp_us": 100000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 101000,
+    "kind": "intent_received",
+    "dst": 1,
+    "sender": 3,
+    "timestamp_us": 100000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 101000,
+    "kind": "intent_received",
+    "dst": 2,
+    "sender": 3,
+    "timestamp_us": 100000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 101300,
+    "kind": "radio",
+    "pid": 8,
+    "ap": 2,
+    "purpose": "announcement",
+    "rx_w": 6.712457009055739e-10,
+    "interference_w": 0.0,
+    "sinr": 2105.5726994481793,
+    "success_probability": 1.0,
+    "draw": 0.6312750855767655,
+    "decoded": true,
+    "airtime_us": 512,
+    "bits": 256,
+    "bandwidth_hz": 20000000.0,
+    "first_unit": 0
+  },
+  {
+    "time_us": 101612,
+    "kind": "server_receipt",
+    "pid": 11,
+    "message_id": 42,
+    "duplicate": false,
+    "capture_us": 100000,
+    "event": null
+  },
+  {
+    "time_us": 101812,
+    "kind": "ap_decode",
+    "ap": 2,
+    "pid": 8,
+    "message_id": 31,
+    "report_age_us": 1812
+  },
+  {
+    "time_us": 101812,
+    "kind": "radio",
+    "pid": 8,
+    "ap": 2,
+    "purpose": "ack",
+    "rx_w": 1.6860929683138495e-09,
+    "interference_w": 0,
+    "sinr": 5288.959494300883,
+    "success_probability": 1.0,
+    "draw": 0.8702662386746738,
+    "decoded": true,
+    "airtime_us": 20,
+    "bits": 32,
+    "bandwidth_hz": 20000000.0,
+    "first_unit": 0
+  },
+  {
+    "time_us": 102812,
+    "kind": "server_receipt",
+    "pid": 8,
+    "message_id": 31,
+    "duplicate": false,
+    "capture_us": 100000,
+    "event": 1
+  },
+  {
+    "time_us": 150000,
+    "kind": "decision",
+    "ap": 1,
+    "intended": [],
+    "actual": [],
+    "peer_senders": [
+      2,
+      3
+    ]
+  },
+  {
+    "time_us": 150000,
+    "kind": "intent_sent",
+    "dst": 2,
+    "bytes": 16,
+    "sender": 1,
+    "timestamp_us": 150000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 150000,
+    "kind": "intent_sent",
+    "dst": 3,
+    "bytes": 16,
+    "sender": 1,
+    "timestamp_us": 150000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 150000,
+    "kind": "decision",
+    "ap": 2,
+    "intended": [],
+    "actual": [],
+    "peer_senders": [
+      1,
+      3
+    ]
+  },
+  {
+    "time_us": 150000,
+    "kind": "intent_sent",
+    "dst": 1,
+    "bytes": 16,
+    "sender": 2,
+    "timestamp_us": 150000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 150000,
+    "kind": "intent_sent",
+    "dst": 3,
+    "bytes": 16,
+    "sender": 2,
+    "timestamp_us": 150000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 150000,
+    "kind": "decision",
+    "ap": 3,
+    "intended": [],
+    "actual": [],
+    "peer_senders": [
+      1,
+      2
+    ]
+  },
+  {
+    "time_us": 150000,
+    "kind": "intent_sent",
+    "dst": 1,
+    "bytes": 16,
+    "sender": 3,
+    "timestamp_us": 150000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 150000,
+    "kind": "intent_sent",
+    "dst": 2,
+    "bytes": 16,
+    "sender": 3,
+    "timestamp_us": 150000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 151000,
+    "kind": "intent_received",
+    "dst": 2,
+    "sender": 1,
+    "timestamp_us": 150000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 151000,
+    "kind": "intent_received",
+    "dst": 3,
+    "sender": 1,
+    "timestamp_us": 150000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 151000,
+    "kind": "intent_received",
+    "dst": 1,
+    "sender": 2,
+    "timestamp_us": 150000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 151000,
+    "kind": "intent_received",
+    "dst": 3,
+    "sender": 2,
+    "timestamp_us": 150000,
+    "bitmap": 4,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 151000,
+    "kind": "intent_received",
+    "dst": 1,
+    "sender": 3,
+    "timestamp_us": 150000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  },
+  {
+    "time_us": 151000,
+    "kind": "intent_received",
+    "dst": 2,
+    "sender": 3,
+    "timestamp_us": 150000,
+    "bitmap": 0,
+    "slack_us": 4294967295
+  }
+]

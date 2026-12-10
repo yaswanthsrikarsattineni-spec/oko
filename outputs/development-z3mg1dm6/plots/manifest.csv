@@ -1,0 +1,3 @@
+file,command,source,config_hash,seed,arm,uncertainty
+development_comparison.png,python -m wardrl.research.figures development outputs/development-z3mg1dm6,../ris.csv,dfc1bbec05346156238c11c6d8b8f2705fed400b759697adb5d1996e1e118fe9,3100..3131,off fixed adaptive,no error bars; descriptive
+development_comparison.pdf,python -m wardrl.research.figures development outputs/development-z3mg1dm6,../ris.csv,dfc1bbec05346156238c11c6d8b8f2705fed400b759697adb5d1996e1e118fe9,3100..3131,off fixed adaptive,no error bars; descriptive

@@ -1,0 +1,674 @@
+[
+  {
+    "split": "train",
+    "diagnostic_seed": 7200,
+    "pids": [
+      16,
+      9,
+      26
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "train",
+    "diagnostic_seed": 7201,
+    "pids": [
+      5,
+      8,
+      14
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "train",
+    "diagnostic_seed": 7202,
+    "pids": [
+      1,
+      7,
+      14
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "train",
+    "diagnostic_seed": 7203,
+    "pids": [
+      1,
+      9,
+      15
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "train",
+    "diagnostic_seed": 7204,
+    "pids": [
+      5,
+      8,
+      13
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "train",
+    "diagnostic_seed": 7205,
+    "pids": [
+      16,
+      6,
+      13
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "train",
+    "diagnostic_seed": 7206,
+    "pids": [
+      2,
+      8,
+      12
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "train",
+    "diagnostic_seed": 7207,
+    "pids": [
+      4,
+      9,
+      13
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "train",
+    "diagnostic_seed": 7208,
+    "pids": [
+      4,
+      6,
+      26
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "train",
+    "diagnostic_seed": 7209,
+    "pids": [
+      5,
+      21,
+      26
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "train",
+    "diagnostic_seed": 7210,
+    "pids": [
+      3,
+      10,
+      26
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "train",
+    "diagnostic_seed": 7211,
+    "pids": [
+      16,
+      10,
+      13
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "train",
+    "diagnostic_seed": 7212,
+    "pids": [
+      4,
+      9,
+      15
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "train",
+    "diagnostic_seed": 7213,
+    "pids": [
+      2,
+      9,
+      13
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "train",
+    "diagnostic_seed": 7214,
+    "pids": [
+      3,
+      10,
+      12
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "train",
+    "diagnostic_seed": 7215,
+    "pids": [
+      1,
+      7,
+      15
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7200,
+    "pids": [
+      18,
+      23,
+      27
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7201,
+    "pids": [
+      18,
+      23,
+      28
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7202,
+    "pids": [
+      17,
+      22,
+      28
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7203,
+    "pids": [
+      17,
+      23,
+      28
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7204,
+    "pids": [
+      18,
+      23,
+      28
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7205,
+    "pids": [
+      17,
+      23,
+      27
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7206,
+    "pids": [
+      17,
+      23,
+      27
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7207,
+    "pids": [
+      18,
+      23,
+      28
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7208,
+    "pids": [
+      18,
+      22,
+      27
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7209,
+    "pids": [
+      18,
+      22,
+      28
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7210,
+    "pids": [
+      18,
+      22,
+      27
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7211,
+    "pids": [
+      18,
+      22,
+      28
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7212,
+    "pids": [
+      18,
+      23,
+      28
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7213,
+    "pids": [
+      17,
+      23,
+      28
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7214,
+    "pids": [
+      18,
+      22,
+      28
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "validation",
+    "diagnostic_seed": 7215,
+    "pids": [
+      17,
+      22,
+      28
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7200,
+    "pids": [
+      20,
+      25,
+      29
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7201,
+    "pids": [
+      20,
+      25,
+      30
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7202,
+    "pids": [
+      19,
+      24,
+      30
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7203,
+    "pids": [
+      19,
+      25,
+      30
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7204,
+    "pids": [
+      20,
+      25,
+      30
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7205,
+    "pids": [
+      19,
+      25,
+      29
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7206,
+    "pids": [
+      19,
+      25,
+      29
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7207,
+    "pids": [
+      20,
+      25,
+      30
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7208,
+    "pids": [
+      20,
+      24,
+      29
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7209,
+    "pids": [
+      20,
+      24,
+      30
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7210,
+    "pids": [
+      20,
+      24,
+      29
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7211,
+    "pids": [
+      20,
+      24,
+      30
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7212,
+    "pids": [
+      20,
+      25,
+      30
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7213,
+    "pids": [
+      19,
+      25,
+      30
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7214,
+    "pids": [
+      20,
+      24,
+      30
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "split": "test",
+    "diagnostic_seed": 7215,
+    "pids": [
+      19,
+      24,
+      30
+    ],
+    "counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  }
+]

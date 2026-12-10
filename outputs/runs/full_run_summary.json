@@ -1,0 +1,93 @@
+{
+  "profile_name": "full_v1",
+  "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "train_patients": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "per_seed": [
+    {
+      "seed": 10,
+      "status": "complete",
+      "profile": "full_v1",
+      "run_dir": "outputs/runs/full_v1_seed10_20261209T145813Z",
+      "update_count": 500,
+      "step_count": 100000,
+      "cumulative_reward": -482564.1666666843,
+      "final_checkpoint": "outputs/runs/full_v1_seed10_20261209T145813Z/ckpt_update_00500.pt",
+      "wall_seconds": 701.01,
+      "resumed_from": null
+    },
+    {
+      "seed": 11,
+      "status": "complete",
+      "profile": "full_v1",
+      "run_dir": "outputs/runs/full_v1_seed11_20261209T150954Z",
+      "update_count": 500,
+      "step_count": 100000,
+      "cumulative_reward": -484925.4166666842,
+      "final_checkpoint": "outputs/runs/full_v1_seed11_20261209T150954Z/ckpt_update_00500.pt",
+      "wall_seconds": 668.14,
+      "resumed_from": null
+    },
+    {
+      "seed": 12,
+      "status": "complete",
+      "profile": "full_v1",
+      "run_dir": "outputs/runs/full_v1_seed12_20261209T152102Z",
+      "update_count": 500,
+      "step_count": 100000,
+      "cumulative_reward": -525032.9166666815,
+      "final_checkpoint": "outputs/runs/full_v1_seed12_20261209T152102Z/ckpt_update_00500.pt",
+      "wall_seconds": 603.87,
+      "resumed_from": null
+    },
+    {
+      "seed": 13,
+      "status": "complete",
+      "profile": "full_v1",
+      "run_dir": "outputs/runs/full_v1_seed13_20261209T153106Z",
+      "update_count": 500,
+      "step_count": 100000,
+      "cumulative_reward": -700260.4166666709,
+      "final_checkpoint": "outputs/runs/full_v1_seed13_20261209T153106Z/ckpt_update_00500.pt",
+      "wall_seconds": 609.33,
+      "resumed_from": null
+    },
+    {
+      "seed": 14,
+      "status": "complete",
+      "profile": "full_v1",
+      "run_dir": "outputs/runs/full_v1_seed14_20261209T154115Z",
+      "update_count": 500,
+      "step_count": 100000,
+      "cumulative_reward": -463484.5833333483,
+      "final_checkpoint": "outputs/runs/full_v1_seed14_20261209T154115Z/ckpt_update_00500.pt",
+      "wall_seconds": 610.96,
+      "resumed_from": null
+    }
+  ],
+  "grand_wall_seconds": 3193.33
+}

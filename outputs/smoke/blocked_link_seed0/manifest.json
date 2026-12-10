@@ -1,0 +1,11 @@
+{
+  "run_id": "blocked_link_seed0",
+  "files": {
+    "transmissions": "transmissions.parquet",
+    "receipts": "receipts.parquet"
+  },
+  "counts": {
+    "transmissions": 67,
+    "receipts": 58
+  }
+}

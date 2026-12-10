@@ -1,0 +1,11 @@
+{
+  "run_id": "genuine_miss_seed0",
+  "files": {
+    "transmissions": "transmissions.parquet",
+    "receipts": "receipts.parquet"
+  },
+  "counts": {
+    "transmissions": 67,
+    "receipts": 58
+  }
+}

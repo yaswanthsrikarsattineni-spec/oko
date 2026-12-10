@@ -1,0 +1,11 @@
+{
+  "run_id": "routine_third_ap_seed0",
+  "files": {
+    "transmissions": "transmissions.parquet",
+    "receipts": "receipts.parquet"
+  },
+  "counts": {
+    "transmissions": 91,
+    "receipts": 91
+  }
+}

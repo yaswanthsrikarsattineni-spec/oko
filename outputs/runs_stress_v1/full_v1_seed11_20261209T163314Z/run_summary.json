@@ -1,0 +1,15 @@
+{
+  "run_dir": "outputs/runs_stress_v1/full_v1_seed11_20261209T163314Z",
+  "wall_seconds": 610.59,
+  "updates_logged": 500,
+  "profile": "full_v1",
+  "seed": 11,
+  "config_hash": "0d09409be6b57c5f5b8c73058c485594bb72b9f06fe5f2910b438d8b73f2f4e7",
+  "resumed": false,
+  "last_checkpoint": {
+    "path": "outputs/runs_stress_v1/full_v1_seed11_20261209T163314Z/ckpt_update_00500.pt",
+    "sha256": "ca8174b84f92fb37ffa620dc1230bd832ab93491147fc7ccbec2ec471db85bda",
+    "bytes": 416224
+  },
+  "final_checkpoint": "outputs/runs_stress_v1/full_v1_seed11_20261209T163314Z/ckpt_update_00500.pt"
+}

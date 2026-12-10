@@ -1,0 +1,11 @@
+{
+  "run_id": "on_time_alert_seed0",
+  "files": {
+    "transmissions": "transmissions.parquet",
+    "receipts": "receipts.parquet"
+  },
+  "counts": {
+    "transmissions": 61,
+    "receipts": 61
+  }
+}

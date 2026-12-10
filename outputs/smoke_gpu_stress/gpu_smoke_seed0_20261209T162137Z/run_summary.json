@@ -1,0 +1,15 @@
+{
+  "run_dir": "/home/yaswanth-srikar-sattineni/ward-rl/outputs/smoke_gpu_stress/gpu_smoke_seed0_20261209T162137Z",
+  "wall_seconds": 1.15,
+  "updates_logged": 2,
+  "profile": "gpu_smoke",
+  "seed": 0,
+  "config_hash": "0d09409be6b57c5f5b8c73058c485594bb72b9f06fe5f2910b438d8b73f2f4e7",
+  "resumed": false,
+  "last_checkpoint": {
+    "path": "/home/yaswanth-srikar-sattineni/ward-rl/outputs/smoke_gpu_stress/gpu_smoke_seed0_20261209T162137Z/ckpt_update_00002.pt",
+    "sha256": "521565e4fdda641afa84fab3bd20a13a329e855a5f2e351e61e381f84d24855e",
+    "bytes": 416160
+  },
+  "final_checkpoint": "/home/yaswanth-srikar-sattineni/ward-rl/outputs/smoke_gpu_stress/gpu_smoke_seed0_20261209T162137Z/ckpt_update_00002.pt"
+}

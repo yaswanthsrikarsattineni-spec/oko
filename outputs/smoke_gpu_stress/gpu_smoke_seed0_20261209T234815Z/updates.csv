@@ -1,0 +1,3 @@
+update,wall_s,cumulative_reward,alerts_total,alerts_served,alerts_missed,staleness_mean_us,gpu_memory_mb
+0,0.66,51.59150833333333,64,53,11,234166.66666666666,17.5
+1,1.08,124.87782499999997,96,75,21,217916.66666666666,17.5

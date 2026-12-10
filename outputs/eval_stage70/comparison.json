@@ -1,0 +1,48 @@
+{
+  "policies": [
+    {
+      "name": "heuristic",
+      "n_episodes": 6,
+      "mean_miss_rate": 0.20218841374269006,
+      "std_miss_rate": 0.03817838417143509,
+      "mean_staleness_us": 200555.5555555556,
+      "std_staleness_us": 18400.550179643556,
+      "mean_energy_spent_j": 0.0006144000000000059
+    },
+    {
+      "name": "max_grant",
+      "n_episodes": 6,
+      "mean_miss_rate": 0.20218841374269006,
+      "std_miss_rate": 0.03817838417143509,
+      "mean_staleness_us": 125277.77777777777,
+      "std_staleness_us": 7417.238846010381,
+      "mean_energy_spent_j": 0.0012702720000000514
+    },
+    {
+      "name": "random",
+      "n_episodes": 6,
+      "mean_miss_rate": 0.2034904970760234,
+      "std_miss_rate": 0.037516263052683595,
+      "mean_staleness_us": 193333.33333333334,
+      "std_staleness_us": 42633.23342877705,
+      "mean_energy_spent_j": 0.0007391146666666814
+    }
+  ],
+  "extra": {
+    "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+    "seeds": [
+      200,
+      201,
+      202
+    ],
+    "patients": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "episodes_per_seed": 2
+  }
+}

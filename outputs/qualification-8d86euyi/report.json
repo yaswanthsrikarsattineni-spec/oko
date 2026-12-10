@@ -1,0 +1,3503 @@
+{
+  "split_projection": {
+    "train_patients": {
+      "1": 1,
+      "2": 1,
+      "3": 1
+    },
+    "val_patients": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "test_patients": {
+      "1": 0,
+      "2": 0,
+      "3": 1
+    }
+  },
+  "source_hashes": {
+    "radio.py": "d7d01df241570f3159d885edea12a3f3861539bfbc5ed66018346ccfe759e175",
+    "metrics.py": "13bc2c1184f93c1a56bfe16e98de163426b917cf8e192a06a4b2cd7d517cfa75",
+    "qualification_plot.py": "d8790e7c7d4bc3dcb5e458228504df72af4187ff4e44a037b353cc23708461db",
+    "fixture.py": "783739553b32687e5dbc61c380e1d795c0d395a6f69ac32916f1ef74b5b84c1b",
+    "qualify.py": "ea403853b04b75756510e86da721e33d8dc231340c3e2890546ca120f35ca349",
+    "sim.py": "81efb21336b234e2a325a91533bebda2468baf8bd80b8ce7d7fde7ba1f8f52b8",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "arms.py": "217efc5af05f2ca6583e052be934412d2dbea54264cf83822323dfcb14359b52"
+  },
+  "margin": {
+    "verified": true,
+    "differences": 4,
+    "noise_dbm": -53.0,
+    "code": 4,
+    "off": {
+      "ontime": 1.0,
+      "decoded": true,
+      "probability": 0.8727117091450148,
+      "draw": 0.8595483845309498,
+      "arrival_us": 2812
+    },
+    "on": {
+      "ontime": 0.0,
+      "decoded": false,
+      "probability": 0.8476742024387621,
+      "draw": 0.8595483845309498,
+      "arrival_us": 52812
+    }
+  },
+  "seed": 42,
+  "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+  "tables": {
+    "conflict": {
+      "arms": {
+        "A": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed"
+          },
+          "arm": "A",
+          "coordination": false,
+          "active": [
+            false,
+            false
+          ],
+          "policy": "followup",
+          "codes": null,
+          "trace_hash": "f9a04ce1c0e3940d2be62c127c9f2e6bcacb1f36724887dfd31ac8ac7b13c6c0",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "6c7127ebc2ff081b360f62d3211387b0510fe913ce5bfbdbfd48287ae1c4edb3",
+          "metrics": {
+            "control_overlap_pairs": 2,
+            "ontime": 1.0,
+            "routine_aoi_ms": 98.47603333333333,
+            "worst_routine_ms": 100.0,
+            "overlap_pairs": 0,
+            "interference_w_us": 6.917455113215457e-06,
+            "switch_j": 0,
+            "grants": 4,
+            "tx_airtime_us": 1536,
+            "charging_j": 0.029999999999999995,
+            "ap_control_j": 1.6404890956485026e-05,
+            "gateway_j": 0.00022648257558798677,
+            "harvested_j": 0.0,
+            "outages": 0,
+            "peer_bytes": 0
+          },
+          "energy_final_j": {
+            "1": 0.49996397828294137,
+            "2": 0.4999938,
+            "3": 0.4999938,
+            "4": 0.4999938,
+            "5": 0.4999938,
+            "6": 0.4999938,
+            "7": 0.4999938,
+            "8": 0.4999771391414707,
+            "9": 0.4999938,
+            "10": 0.4999938,
+            "11": 0.4999938,
+            "12": 0.4999938,
+            "13": 0.4999938,
+            "14": 0.4999938,
+            "15": 0.4999938,
+            "16": 0.4999938,
+            "17": 0.4999938,
+            "18": 0.4999938,
+            "19": 0.4999938,
+            "20": 0.4999938,
+            "21": 0.4999938,
+            "22": 0.4999938,
+            "23": 0.4999938,
+            "24": 0.4999938,
+            "25": 0.4999938,
+            "26": 0.4999938,
+            "27": 0.4999938,
+            "28": 0.4999938,
+            "29": 0.4999938,
+            "30": 0.4999938
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1
+          },
+          "events_per_onset": {
+            "0": 2
+          }
+        },
+        "B": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed"
+          },
+          "arm": "B",
+          "coordination": true,
+          "active": [
+            false,
+            false
+          ],
+          "policy": "followup",
+          "codes": null,
+          "trace_hash": "f9a04ce1c0e3940d2be62c127c9f2e6bcacb1f36724887dfd31ac8ac7b13c6c0",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "c0f641f9d0f27c1a01d4d9f94b8949b358fcc06bf83a28df4b344d7e2dc85961",
+          "metrics": {
+            "control_overlap_pairs": 0,
+            "ontime": 1.0,
+            "routine_aoi_ms": 96.96873333333333,
+            "worst_routine_ms": 100.0,
+            "overlap_pairs": 0,
+            "interference_w_us": 0.0,
+            "switch_j": 0,
+            "grants": 4,
+            "tx_airtime_us": 2048,
+            "charging_j": 0.029999999999999995,
+            "ap_control_j": 1.7666805645445413e-05,
+            "gateway_j": 0.00023964343411731582,
+            "harvested_j": 0.0,
+            "outages": 0,
+            "peer_bytes": 384
+          },
+          "energy_final_j": {
+            "1": 0.49996397828294137,
+            "2": 0.4999938,
+            "3": 0.4999938,
+            "4": 0.4999938,
+            "5": 0.4999938,
+            "6": 0.4999938,
+            "7": 0.4999938,
+            "8": 0.49996397828294137,
+            "9": 0.4999938,
+            "10": 0.4999938,
+            "11": 0.4999938,
+            "12": 0.4999938,
+            "13": 0.4999938,
+            "14": 0.4999938,
+            "15": 0.4999938,
+            "16": 0.4999938,
+            "17": 0.4999938,
+            "18": 0.4999938,
+            "19": 0.4999938,
+            "20": 0.4999938,
+            "21": 0.4999938,
+            "22": 0.4999938,
+            "23": 0.4999938,
+            "24": 0.4999938,
+            "25": 0.4999938,
+            "26": 0.4999938,
+            "27": 0.4999938,
+            "28": 0.4999938,
+            "29": 0.4999938,
+            "30": 0.4999938
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1
+          },
+          "events_per_onset": {
+            "0": 2
+          }
+        },
+        "C": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed"
+          },
+          "arm": "C",
+          "coordination": false,
+          "active": [
+            true,
+            true
+          ],
+          "policy": "followup",
+          "codes": null,
+          "trace_hash": "f9a04ce1c0e3940d2be62c127c9f2e6bcacb1f36724887dfd31ac8ac7b13c6c0",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "382fc5b2d51afbcd14d5217e57f94abc633e406579d2a522b1937fcacd3a39ab",
+          "metrics": {
+            "control_overlap_pairs": 2,
+            "ontime": 1.0,
+            "routine_aoi_ms": 98.47603333333333,
+            "worst_routine_ms": 100.0,
+            "overlap_pairs": 0,
+            "interference_w_us": 6.991614936069236e-06,
+            "switch_j": 0,
+            "grants": 4,
+            "tx_airtime_us": 1536,
+            "charging_j": 0.029999999999999995,
+            "ap_control_j": 1.6404890956485026e-05,
+            "gateway_j": 0.00022648257558798677,
+            "harvested_j": 0.0,
+            "outages": 0,
+            "peer_bytes": 0
+          },
+          "energy_final_j": {
+            "1": 0.49996397828294137,
+            "2": 0.4999938,
+            "3": 0.4999938,
+            "4": 0.4999938,
+            "5": 0.4999938,
+            "6": 0.4999938,
+            "7": 0.4999938,
+            "8": 0.4999771391414707,
+            "9": 0.4999938,
+            "10": 0.4999938,
+            "11": 0.4999938,
+            "12": 0.4999938,
+            "13": 0.4999938,
+            "14": 0.4999938,
+            "15": 0.4999938,
+            "16": 0.4999938,
+            "17": 0.4999938,
+            "18": 0.4999938,
+            "19": 0.4999938,
+            "20": 0.4999938,
+            "21": 0.4999938,
+            "22": 0.4999938,
+            "23": 0.4999938,
+            "24": 0.4999938,
+            "25": 0.4999938,
+            "26": 0.4999938,
+            "27": 0.4999938,
+            "28": 0.4999938,
+            "29": 0.4999938,
+            "30": 0.4999938
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1
+          },
+          "events_per_onset": {
+            "0": 2
+          }
+        },
+        "D": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed"
+          },
+          "arm": "D",
+          "coordination": true,
+          "active": [
+            true,
+            true
+          ],
+          "policy": "followup",
+          "codes": null,
+          "trace_hash": "f9a04ce1c0e3940d2be62c127c9f2e6bcacb1f36724887dfd31ac8ac7b13c6c0",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "7728382788fb8119eeb0a5c80324c131f5c7f00faafbf4b48eed7c151000504f",
+          "metrics": {
+            "control_overlap_pairs": 0,
+            "ontime": 1.0,
+            "routine_aoi_ms": 96.96873333333333,
+            "worst_routine_ms": 100.0,
+            "overlap_pairs": 0,
+            "interference_w_us": 0.0,
+            "switch_j": 0,
+            "grants": 4,
+            "tx_airtime_us": 2048,
+            "charging_j": 0.029999999999999995,
+            "ap_control_j": 1.7666805645445413e-05,
+            "gateway_j": 0.00023964343411731582,
+            "harvested_j": 0.0,
+            "outages": 0,
+            "peer_bytes": 384
+          },
+          "energy_final_j": {
+            "1": 0.49996397828294137,
+            "2": 0.4999938,
+            "3": 0.4999938,
+            "4": 0.4999938,
+            "5": 0.4999938,
+            "6": 0.4999938,
+            "7": 0.4999938,
+            "8": 0.49996397828294137,
+            "9": 0.4999938,
+            "10": 0.4999938,
+            "11": 0.4999938,
+            "12": 0.4999938,
+            "13": 0.4999938,
+            "14": 0.4999938,
+            "15": 0.4999938,
+            "16": 0.4999938,
+            "17": 0.4999938,
+            "18": 0.4999938,
+            "19": 0.4999938,
+            "20": 0.4999938,
+            "21": 0.4999938,
+            "22": 0.4999938,
+            "23": 0.4999938,
+            "24": 0.4999938,
+            "25": 0.4999938,
+            "26": 0.4999938,
+            "27": 0.4999938,
+            "28": 0.4999938,
+            "29": 0.4999938,
+            "30": 0.4999938
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1
+          },
+          "events_per_onset": {
+            "0": 2
+          }
+        }
+      },
+      "contrasts": {
+        "control_overlap_pairs": {
+          "BA": -2,
+          "CA": 0,
+          "DC": -2,
+          "DB": 0,
+          "interaction": 0
+        },
+        "ontime": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "routine_aoi_ms": {
+          "BA": -1.5073000000000008,
+          "CA": 0.0,
+          "DC": -1.5073000000000008,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "worst_routine_ms": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "overlap_pairs": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "interference_w_us": {
+          "BA": -6.917455113215457e-06,
+          "CA": 7.415982285377894e-08,
+          "DC": -6.991614936069236e-06,
+          "DB": 0.0,
+          "interaction": -7.415982285377894e-08
+        },
+        "switch_j": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "grants": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "tx_airtime_us": {
+          "BA": 512,
+          "CA": 0,
+          "DC": 512,
+          "DB": 0,
+          "interaction": 0
+        },
+        "charging_j": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "ap_control_j": {
+          "BA": 1.2619146889603876e-06,
+          "CA": 0.0,
+          "DC": 1.2619146889603876e-06,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "gateway_j": {
+          "BA": 1.3160858529329052e-05,
+          "CA": 0.0,
+          "DC": 1.3160858529329052e-05,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "harvested_j": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "outages": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "peer_bytes": {
+          "BA": 384,
+          "CA": 0,
+          "DC": 384,
+          "DB": 0,
+          "interaction": 0
+        }
+      }
+    },
+    "disjoint": {
+      "arms": {
+        "A": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed"
+          },
+          "arm": "A",
+          "coordination": false,
+          "active": [
+            false,
+            false
+          ],
+          "policy": "followup",
+          "codes": null,
+          "trace_hash": "f9a04ce1c0e3940d2be62c127c9f2e6bcacb1f36724887dfd31ac8ac7b13c6c0",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "c0f641f9d0f27c1a01d4d9f94b8949b358fcc06bf83a28df4b344d7e2dc85961",
+          "metrics": {
+            "control_overlap_pairs": 0,
+            "ontime": 1.0,
+            "routine_aoi_ms": 96.96873333333333,
+            "worst_routine_ms": 100.0,
+            "overlap_pairs": 0,
+            "interference_w_us": 0.0,
+            "switch_j": 0,
+            "grants": 4,
+            "tx_airtime_us": 2048,
+            "charging_j": 0.029999999999999995,
+            "ap_control_j": 1.7666805645445413e-05,
+            "gateway_j": 0.00023964343411731582,
+            "harvested_j": 0.0,
+            "outages": 0,
+            "peer_bytes": 0
+          },
+          "energy_final_j": {
+            "1": 0.49996397828294137,
+            "2": 0.4999938,
+            "3": 0.4999938,
+            "4": 0.4999938,
+            "5": 0.4999938,
+            "6": 0.4999938,
+            "7": 0.4999938,
+            "8": 0.49996397828294137,
+            "9": 0.4999938,
+            "10": 0.4999938,
+            "11": 0.4999938,
+            "12": 0.4999938,
+            "13": 0.4999938,
+            "14": 0.4999938,
+            "15": 0.4999938,
+            "16": 0.4999938,
+            "17": 0.4999938,
+            "18": 0.4999938,
+            "19": 0.4999938,
+            "20": 0.4999938,
+            "21": 0.4999938,
+            "22": 0.4999938,
+            "23": 0.4999938,
+            "24": 0.4999938,
+            "25": 0.4999938,
+            "26": 0.4999938,
+            "27": 0.4999938,
+            "28": 0.4999938,
+            "29": 0.4999938,
+            "30": 0.4999938
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1
+          },
+          "events_per_onset": {
+            "0": 2
+          }
+        },
+        "B": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed"
+          },
+          "arm": "B",
+          "coordination": true,
+          "active": [
+            false,
+            false
+          ],
+          "policy": "followup",
+          "codes": null,
+          "trace_hash": "f9a04ce1c0e3940d2be62c127c9f2e6bcacb1f36724887dfd31ac8ac7b13c6c0",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "c0f641f9d0f27c1a01d4d9f94b8949b358fcc06bf83a28df4b344d7e2dc85961",
+          "metrics": {
+            "control_overlap_pairs": 0,
+            "ontime": 1.0,
+            "routine_aoi_ms": 96.96873333333333,
+            "worst_routine_ms": 100.0,
+            "overlap_pairs": 0,
+            "interference_w_us": 0.0,
+            "switch_j": 0,
+            "grants": 4,
+            "tx_airtime_us": 2048,
+            "charging_j": 0.029999999999999995,
+            "ap_control_j": 1.7666805645445413e-05,
+            "gateway_j": 0.00023964343411731582,
+            "harvested_j": 0.0,
+            "outages": 0,
+            "peer_bytes": 384
+          },
+          "energy_final_j": {
+            "1": 0.49996397828294137,
+            "2": 0.4999938,
+            "3": 0.4999938,
+            "4": 0.4999938,
+            "5": 0.4999938,
+            "6": 0.4999938,
+            "7": 0.4999938,
+            "8": 0.49996397828294137,
+            "9": 0.4999938,
+            "10": 0.4999938,
+            "11": 0.4999938,
+            "12": 0.4999938,
+            "13": 0.4999938,
+            "14": 0.4999938,
+            "15": 0.4999938,
+            "16": 0.4999938,
+            "17": 0.4999938,
+            "18": 0.4999938,
+            "19": 0.4999938,
+            "20": 0.4999938,
+            "21": 0.4999938,
+            "22": 0.4999938,
+            "23": 0.4999938,
+            "24": 0.4999938,
+            "25": 0.4999938,
+            "26": 0.4999938,
+            "27": 0.4999938,
+            "28": 0.4999938,
+            "29": 0.4999938,
+            "30": 0.4999938
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1
+          },
+          "events_per_onset": {
+            "0": 2
+          }
+        },
+        "C": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed"
+          },
+          "arm": "C",
+          "coordination": false,
+          "active": [
+            true,
+            true
+          ],
+          "policy": "followup",
+          "codes": null,
+          "trace_hash": "f9a04ce1c0e3940d2be62c127c9f2e6bcacb1f36724887dfd31ac8ac7b13c6c0",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "7728382788fb8119eeb0a5c80324c131f5c7f00faafbf4b48eed7c151000504f",
+          "metrics": {
+            "control_overlap_pairs": 0,
+            "ontime": 1.0,
+            "routine_aoi_ms": 96.96873333333333,
+            "worst_routine_ms": 100.0,
+            "overlap_pairs": 0,
+            "interference_w_us": 0.0,
+            "switch_j": 0,
+            "grants": 4,
+            "tx_airtime_us": 2048,
+            "charging_j": 0.029999999999999995,
+            "ap_control_j": 1.7666805645445413e-05,
+            "gateway_j": 0.00023964343411731582,
+            "harvested_j": 0.0,
+            "outages": 0,
+            "peer_bytes": 0
+          },
+          "energy_final_j": {
+            "1": 0.49996397828294137,
+            "2": 0.4999938,
+            "3": 0.4999938,
+            "4": 0.4999938,
+            "5": 0.4999938,
+            "6": 0.4999938,
+            "7": 0.4999938,
+            "8": 0.49996397828294137,
+            "9": 0.4999938,
+            "10": 0.4999938,
+            "11": 0.4999938,
+            "12": 0.4999938,
+            "13": 0.4999938,
+            "14": 0.4999938,
+            "15": 0.4999938,
+            "16": 0.4999938,
+            "17": 0.4999938,
+            "18": 0.4999938,
+            "19": 0.4999938,
+            "20": 0.4999938,
+            "21": 0.4999938,
+            "22": 0.4999938,
+            "23": 0.4999938,
+            "24": 0.4999938,
+            "25": 0.4999938,
+            "26": 0.4999938,
+            "27": 0.4999938,
+            "28": 0.4999938,
+            "29": 0.4999938,
+            "30": 0.4999938
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1
+          },
+          "events_per_onset": {
+            "0": 2
+          }
+        },
+        "D": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed"
+          },
+          "arm": "D",
+          "coordination": true,
+          "active": [
+            true,
+            true
+          ],
+          "policy": "followup",
+          "codes": null,
+          "trace_hash": "f9a04ce1c0e3940d2be62c127c9f2e6bcacb1f36724887dfd31ac8ac7b13c6c0",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "7728382788fb8119eeb0a5c80324c131f5c7f00faafbf4b48eed7c151000504f",
+          "metrics": {
+            "control_overlap_pairs": 0,
+            "ontime": 1.0,
+            "routine_aoi_ms": 96.96873333333333,
+            "worst_routine_ms": 100.0,
+            "overlap_pairs": 0,
+            "interference_w_us": 0.0,
+            "switch_j": 0,
+            "grants": 4,
+            "tx_airtime_us": 2048,
+            "charging_j": 0.029999999999999995,
+            "ap_control_j": 1.7666805645445413e-05,
+            "gateway_j": 0.00023964343411731582,
+            "harvested_j": 0.0,
+            "outages": 0,
+            "peer_bytes": 384
+          },
+          "energy_final_j": {
+            "1": 0.49996397828294137,
+            "2": 0.4999938,
+            "3": 0.4999938,
+            "4": 0.4999938,
+            "5": 0.4999938,
+            "6": 0.4999938,
+            "7": 0.4999938,
+            "8": 0.49996397828294137,
+            "9": 0.4999938,
+            "10": 0.4999938,
+            "11": 0.4999938,
+            "12": 0.4999938,
+            "13": 0.4999938,
+            "14": 0.4999938,
+            "15": 0.4999938,
+            "16": 0.4999938,
+            "17": 0.4999938,
+            "18": 0.4999938,
+            "19": 0.4999938,
+            "20": 0.4999938,
+            "21": 0.4999938,
+            "22": 0.4999938,
+            "23": 0.4999938,
+            "24": 0.4999938,
+            "25": 0.4999938,
+            "26": 0.4999938,
+            "27": 0.4999938,
+            "28": 0.4999938,
+            "29": 0.4999938,
+            "30": 0.4999938
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1
+          },
+          "events_per_onset": {
+            "0": 2
+          }
+        }
+      },
+      "contrasts": {
+        "control_overlap_pairs": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "ontime": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "routine_aoi_ms": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "worst_routine_ms": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "overlap_pairs": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "interference_w_us": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "switch_j": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "grants": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "tx_airtime_us": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "charging_j": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "ap_control_j": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "gateway_j": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "harvested_j": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "outages": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "peer_bytes": {
+          "BA": 384,
+          "CA": 0,
+          "DC": 384,
+          "DB": 0,
+          "interaction": 0
+        }
+      }
+    },
+    "smoke_four": {
+      "arms": {
+        "A": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed",
+            "3": "clear_direct",
+            "4": "clear_direct"
+          },
+          "arm": "A",
+          "coordination": false,
+          "active": [
+            false,
+            false
+          ],
+          "policy": "four",
+          "codes": null,
+          "trace_hash": "d8df9de9987125027c4aa08f6b63eaff75241b309dc2d9ed108f43e4035d61e9",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "e4c1952cc98fe6876ed69aff0e58b633bd4681656c0aa9e8a03725c0516a5172",
+          "metrics": {
+            "control_overlap_pairs": 60,
+            "ontime": 0.75,
+            "routine_aoi_ms": 92.03306666666664,
+            "worst_routine_ms": 150.0,
+            "overlap_pairs": 44,
+            "interference_w_us": 0.0008990238677049103,
+            "switch_j": 0,
+            "grants": 60,
+            "tx_airtime_us": 28160,
+            "charging_j": 0.045000000000000005,
+            "ap_control_j": 0.00025869251123687893,
+            "gateway_j": 0.0010053472191130994,
+            "harvested_j": 0.0,
+            "outages": 7,
+            "peer_bytes": 0
+          },
+          "energy_final_j": {
+            "1": 0.49994796742441167,
+            "2": 0.499963878282941,
+            "3": 0.499963878282941,
+            "4": 0.499963878282941,
+            "5": 0.499963878282941,
+            "6": 0.499963878282941,
+            "7": 0.4999777891414703,
+            "8": 0.19997278914147068,
+            "9": 0.499963878282941,
+            "10": 0.499963878282941,
+            "11": 0.499963878282941,
+            "12": 0.499963878282941,
+            "13": 0.499963878282941,
+            "14": 0.49993480656588235,
+            "15": 0.499963878282941,
+            "16": 0.499963878282941,
+            "17": 0.499963878282941,
+            "18": 0.4999777891414703,
+            "19": 0.499963878282941,
+            "20": 0.499963878282941,
+            "21": 0.499963878282941,
+            "22": 0.499963878282941,
+            "23": 0.4999777891414703,
+            "24": 0.499963878282941,
+            "25": 0.4999777891414703,
+            "26": 0.499963878282941,
+            "27": 0.499963878282941,
+            "28": 0.4999777891414703,
+            "29": 0.499963878282941,
+            "30": 0.0
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1,
+            "3": 2
+          },
+          "events_per_onset": {
+            "0": 4
+          }
+        },
+        "B": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed",
+            "3": "clear_direct",
+            "4": "clear_direct"
+          },
+          "arm": "B",
+          "coordination": true,
+          "active": [
+            false,
+            false
+          ],
+          "policy": "four",
+          "codes": null,
+          "trace_hash": "d8df9de9987125027c4aa08f6b63eaff75241b309dc2d9ed108f43e4035d61e9",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "e844e639083f0bd362f0b693f1230758489cd99e0d43633b4fe6c65286cc7a4f",
+          "metrics": {
+            "control_overlap_pairs": 20,
+            "ontime": 0.75,
+            "routine_aoi_ms": 90.44068888888894,
+            "worst_routine_ms": 150.0,
+            "overlap_pairs": 15,
+            "interference_w_us": 0.0002787652113050598,
+            "switch_j": 0,
+            "grants": 60,
+            "tx_airtime_us": 29696,
+            "charging_j": 0.045000000000000005,
+            "ap_control_j": 0.0002624782553037601,
+            "gateway_j": 0.0010448297947010866,
+            "harvested_j": 0.0,
+            "outages": 7,
+            "peer_bytes": 576
+          },
+          "energy_final_j": {
+            "1": 0.4999479674244111,
+            "2": 0.4999638782829404,
+            "3": 0.4999638782829404,
+            "4": 0.4999638782829404,
+            "5": 0.4999638782829404,
+            "6": 0.4999638782829404,
+            "7": 0.49997778914146973,
+            "8": 0.199947217424412,
+            "9": 0.4999638782829404,
+            "10": 0.4999638782829404,
+            "11": 0.4999638782829404,
+            "12": 0.4999638782829404,
+            "13": 0.4999638782829404,
+            "14": 0.4999348065658818,
+            "15": 0.4999638782829404,
+            "16": 0.4999638782829404,
+            "17": 0.4999638782829404,
+            "18": 0.49997778914146973,
+            "19": 0.4999638782829404,
+            "20": 0.4999638782829404,
+            "21": 0.4999638782829404,
+            "22": 0.4999638782829404,
+            "23": 0.49997778914146973,
+            "24": 0.4999638782829404,
+            "25": 0.4999638782829404,
+            "26": 0.4999638782829404,
+            "27": 0.4999638782829404,
+            "28": 0.49997778914146973,
+            "29": 0.4999638782829404,
+            "30": 0.0
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1,
+            "3": 2
+          },
+          "events_per_onset": {
+            "0": 4
+          }
+        },
+        "C": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed",
+            "3": "clear_direct",
+            "4": "clear_direct"
+          },
+          "arm": "C",
+          "coordination": false,
+          "active": [
+            true,
+            true
+          ],
+          "policy": "four",
+          "codes": null,
+          "trace_hash": "d8df9de9987125027c4aa08f6b63eaff75241b309dc2d9ed108f43e4035d61e9",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "7e8ec16c0a528c156e8e33bc6ba4a9512d929cfdb649b101d0d36a624b2ad6f3",
+          "metrics": {
+            "control_overlap_pairs": 60,
+            "ontime": 0.75,
+            "routine_aoi_ms": 92.03306666666664,
+            "worst_routine_ms": 150.0,
+            "overlap_pairs": 44,
+            "interference_w_us": 0.0009002558515694429,
+            "switch_j": 0,
+            "grants": 60,
+            "tx_airtime_us": 28160,
+            "charging_j": 0.045000000000000005,
+            "ap_control_j": 0.00025869251123687893,
+            "gateway_j": 0.0010053472191130994,
+            "harvested_j": 0.0,
+            "outages": 7,
+            "peer_bytes": 0
+          },
+          "energy_final_j": {
+            "1": 0.49994796742441167,
+            "2": 0.499963878282941,
+            "3": 0.499963878282941,
+            "4": 0.499963878282941,
+            "5": 0.499963878282941,
+            "6": 0.499963878282941,
+            "7": 0.4999777891414703,
+            "8": 0.19997278914147068,
+            "9": 0.499963878282941,
+            "10": 0.499963878282941,
+            "11": 0.499963878282941,
+            "12": 0.499963878282941,
+            "13": 0.499963878282941,
+            "14": 0.49993480656588235,
+            "15": 0.499963878282941,
+            "16": 0.499963878282941,
+            "17": 0.499963878282941,
+            "18": 0.4999777891414703,
+            "19": 0.499963878282941,
+            "20": 0.499963878282941,
+            "21": 0.499963878282941,
+            "22": 0.499963878282941,
+            "23": 0.4999777891414703,
+            "24": 0.499963878282941,
+            "25": 0.4999777891414703,
+            "26": 0.499963878282941,
+            "27": 0.499963878282941,
+            "28": 0.4999777891414703,
+            "29": 0.499963878282941,
+            "30": 0.0
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1,
+            "3": 2
+          },
+          "events_per_onset": {
+            "0": 4
+          }
+        },
+        "D": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed",
+            "3": "clear_direct",
+            "4": "clear_direct"
+          },
+          "arm": "D",
+          "coordination": true,
+          "active": [
+            true,
+            true
+          ],
+          "policy": "four",
+          "codes": null,
+          "trace_hash": "d8df9de9987125027c4aa08f6b63eaff75241b309dc2d9ed108f43e4035d61e9",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "27a9cc8703cfe14e11d6f709cd3df93f7998471fcabb4131b4cdb214cecf6438",
+          "metrics": {
+            "control_overlap_pairs": 20,
+            "ontime": 0.75,
+            "routine_aoi_ms": 90.44068888888894,
+            "worst_routine_ms": 150.0,
+            "overlap_pairs": 15,
+            "interference_w_us": 0.0002788128190757853,
+            "switch_j": 0,
+            "grants": 60,
+            "tx_airtime_us": 29696,
+            "charging_j": 0.045000000000000005,
+            "ap_control_j": 0.0002624782553037601,
+            "gateway_j": 0.0010448297947010866,
+            "harvested_j": 0.0,
+            "outages": 7,
+            "peer_bytes": 576
+          },
+          "energy_final_j": {
+            "1": 0.4999479674244111,
+            "2": 0.4999638782829404,
+            "3": 0.4999638782829404,
+            "4": 0.4999638782829404,
+            "5": 0.4999638782829404,
+            "6": 0.4999638782829404,
+            "7": 0.49997778914146973,
+            "8": 0.199947217424412,
+            "9": 0.4999638782829404,
+            "10": 0.4999638782829404,
+            "11": 0.4999638782829404,
+            "12": 0.4999638782829404,
+            "13": 0.4999638782829404,
+            "14": 0.4999348065658818,
+            "15": 0.4999638782829404,
+            "16": 0.4999638782829404,
+            "17": 0.4999638782829404,
+            "18": 0.49997778914146973,
+            "19": 0.4999638782829404,
+            "20": 0.4999638782829404,
+            "21": 0.4999638782829404,
+            "22": 0.4999638782829404,
+            "23": 0.49997778914146973,
+            "24": 0.4999638782829404,
+            "25": 0.4999638782829404,
+            "26": 0.4999638782829404,
+            "27": 0.4999638782829404,
+            "28": 0.49997778914146973,
+            "29": 0.4999638782829404,
+            "30": 0.0
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1,
+            "3": 2
+          },
+          "events_per_onset": {
+            "0": 4
+          }
+        }
+      },
+      "contrasts": {
+        "control_overlap_pairs": {
+          "BA": -40,
+          "CA": 0,
+          "DC": -40,
+          "DB": 0,
+          "interaction": 0
+        },
+        "ontime": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "routine_aoi_ms": {
+          "BA": -1.592377777777699,
+          "CA": 0.0,
+          "DC": -1.592377777777699,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "worst_routine_ms": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "overlap_pairs": {
+          "BA": -29,
+          "CA": 0,
+          "DC": -29,
+          "DB": 0,
+          "interaction": 0
+        },
+        "interference_w_us": {
+          "BA": -0.0006202586563998505,
+          "CA": 1.2319838645325713e-06,
+          "DC": -0.0006214430324936576,
+          "DB": 4.76077707254924e-08,
+          "interaction": -1.1843760938070247e-06
+        },
+        "switch_j": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "grants": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "tx_airtime_us": {
+          "BA": 1536,
+          "CA": 0,
+          "DC": 1536,
+          "DB": 0,
+          "interaction": 0
+        },
+        "charging_j": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "ap_control_j": {
+          "BA": 3.7857440668811527e-06,
+          "CA": 0.0,
+          "DC": 3.7857440668811527e-06,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "gateway_j": {
+          "BA": 3.9482575587987184e-05,
+          "CA": 0.0,
+          "DC": 3.9482575587987184e-05,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "harvested_j": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "outages": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "peer_bytes": {
+          "BA": 576,
+          "CA": 0,
+          "DC": 576,
+          "DB": 0,
+          "interaction": 0
+        }
+      }
+    },
+    "smoke_eight": {
+      "arms": {
+        "A": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed",
+            "3": "clear_direct",
+            "4": "clear_direct"
+          },
+          "arm": "A",
+          "coordination": false,
+          "active": [
+            false,
+            false
+          ],
+          "policy": "eight",
+          "codes": null,
+          "trace_hash": "d8df9de9987125027c4aa08f6b63eaff75241b309dc2d9ed108f43e4035d61e9",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "a3e3ce7acf03487323870d0ae3e983e3bdf21fac278d3d04026e31df7dce3e1a",
+          "metrics": {
+            "control_overlap_pairs": 120,
+            "ontime": 0.75,
+            "routine_aoi_ms": 70.99900000000002,
+            "worst_routine_ms": 150.0,
+            "overlap_pairs": 70,
+            "interference_w_us": 0.0015200067995519264,
+            "switch_j": 0,
+            "grants": 120,
+            "tx_airtime_us": 41472,
+            "charging_j": 0.045000000000000005,
+            "ap_control_j": 0.0004807894964939077,
+            "gateway_j": 0.0013910295408756555,
+            "harvested_j": 0.0,
+            "outages": 9,
+            "peer_bytes": 0
+          },
+          "energy_final_j": {
+            "1": 0.4999340565658818,
+            "2": 0.4999492174244111,
+            "3": 0.4999492174244111,
+            "4": 0.4999492174244111,
+            "5": 0.4999492174244111,
+            "6": 0.4999492174244111,
+            "7": 0.4999631282829404,
+            "8": 0.19997278914147068,
+            "9": 0.4999492174244111,
+            "10": 0.4999492174244111,
+            "11": 0.4999492174244111,
+            "12": 0.4999492174244111,
+            "13": 0.4999492174244111,
+            "14": 0.4999340565658818,
+            "15": 0.4999492174244111,
+            "16": 0.4999492174244111,
+            "17": 0.4999492174244111,
+            "18": 0.4999492174244111,
+            "19": 0.49996237828294043,
+            "20": 0.49996237828294043,
+            "21": 0.4999492174244111,
+            "22": 0.4999492174244111,
+            "23": 0.4999492174244111,
+            "24": 0.49996237828294043,
+            "25": 0.49996237828294043,
+            "26": 0.4999492174244111,
+            "27": 0.4999492174244111,
+            "28": 0.4999492174244111,
+            "29": 0.49996237828294043,
+            "30": 0.0
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1,
+            "3": 2
+          },
+          "events_per_onset": {
+            "0": 4
+          }
+        },
+        "B": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed",
+            "3": "clear_direct",
+            "4": "clear_direct"
+          },
+          "arm": "B",
+          "coordination": true,
+          "active": [
+            false,
+            false
+          ],
+          "policy": "eight",
+          "codes": null,
+          "trace_hash": "d8df9de9987125027c4aa08f6b63eaff75241b309dc2d9ed108f43e4035d61e9",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "a3e3ce7acf03487323870d0ae3e983e3bdf21fac278d3d04026e31df7dce3e1a",
+          "metrics": {
+            "control_overlap_pairs": 120,
+            "ontime": 0.75,
+            "routine_aoi_ms": 70.99900000000002,
+            "worst_routine_ms": 150.0,
+            "overlap_pairs": 70,
+            "interference_w_us": 0.0015200067995519264,
+            "switch_j": 0,
+            "grants": 120,
+            "tx_airtime_us": 41472,
+            "charging_j": 0.045000000000000005,
+            "ap_control_j": 0.0004807894964939077,
+            "gateway_j": 0.0013910295408756555,
+            "harvested_j": 0.0,
+            "outages": 9,
+            "peer_bytes": 576
+          },
+          "energy_final_j": {
+            "1": 0.4999340565658818,
+            "2": 0.4999492174244111,
+            "3": 0.4999492174244111,
+            "4": 0.4999492174244111,
+            "5": 0.4999492174244111,
+            "6": 0.4999492174244111,
+            "7": 0.4999631282829404,
+            "8": 0.19997278914147068,
+            "9": 0.4999492174244111,
+            "10": 0.4999492174244111,
+            "11": 0.4999492174244111,
+            "12": 0.4999492174244111,
+            "13": 0.4999492174244111,
+            "14": 0.4999340565658818,
+            "15": 0.4999492174244111,
+            "16": 0.4999492174244111,
+            "17": 0.4999492174244111,
+            "18": 0.4999492174244111,
+            "19": 0.49996237828294043,
+            "20": 0.49996237828294043,
+            "21": 0.4999492174244111,
+            "22": 0.4999492174244111,
+            "23": 0.4999492174244111,
+            "24": 0.49996237828294043,
+            "25": 0.49996237828294043,
+            "26": 0.4999492174244111,
+            "27": 0.4999492174244111,
+            "28": 0.4999492174244111,
+            "29": 0.49996237828294043,
+            "30": 0.0
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1,
+            "3": 2
+          },
+          "events_per_onset": {
+            "0": 4
+          }
+        },
+        "C": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed",
+            "3": "clear_direct",
+            "4": "clear_direct"
+          },
+          "arm": "C",
+          "coordination": false,
+          "active": [
+            true,
+            true
+          ],
+          "policy": "eight",
+          "codes": null,
+          "trace_hash": "d8df9de9987125027c4aa08f6b63eaff75241b309dc2d9ed108f43e4035d61e9",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "98a81e2b6f7912c09d8915858f5b87634b73e4b3a3c1cff43f50482a01eb5303",
+          "metrics": {
+            "control_overlap_pairs": 120,
+            "ontime": 0.75,
+            "routine_aoi_ms": 70.99900000000002,
+            "worst_routine_ms": 150.0,
+            "overlap_pairs": 70,
+            "interference_w_us": 0.0015215454094896982,
+            "switch_j": 0,
+            "grants": 120,
+            "tx_airtime_us": 41472,
+            "charging_j": 0.045000000000000005,
+            "ap_control_j": 0.0004807894964939077,
+            "gateway_j": 0.0013910295408756555,
+            "harvested_j": 0.0,
+            "outages": 9,
+            "peer_bytes": 0
+          },
+          "energy_final_j": {
+            "1": 0.4999340565658818,
+            "2": 0.4999492174244111,
+            "3": 0.4999492174244111,
+            "4": 0.4999492174244111,
+            "5": 0.4999492174244111,
+            "6": 0.4999492174244111,
+            "7": 0.4999631282829404,
+            "8": 0.19997278914147068,
+            "9": 0.4999492174244111,
+            "10": 0.4999492174244111,
+            "11": 0.4999492174244111,
+            "12": 0.4999492174244111,
+            "13": 0.4999492174244111,
+            "14": 0.4999340565658818,
+            "15": 0.4999492174244111,
+            "16": 0.4999492174244111,
+            "17": 0.4999492174244111,
+            "18": 0.4999492174244111,
+            "19": 0.49996237828294043,
+            "20": 0.49996237828294043,
+            "21": 0.4999492174244111,
+            "22": 0.4999492174244111,
+            "23": 0.4999492174244111,
+            "24": 0.49996237828294043,
+            "25": 0.49996237828294043,
+            "26": 0.4999492174244111,
+            "27": 0.4999492174244111,
+            "28": 0.4999492174244111,
+            "29": 0.49996237828294043,
+            "30": 0.0
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1,
+            "3": 2
+          },
+          "events_per_onset": {
+            "0": 4
+          }
+        },
+        "D": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed",
+            "3": "clear_direct",
+            "4": "clear_direct"
+          },
+          "arm": "D",
+          "coordination": true,
+          "active": [
+            true,
+            true
+          ],
+          "policy": "eight",
+          "codes": null,
+          "trace_hash": "d8df9de9987125027c4aa08f6b63eaff75241b309dc2d9ed108f43e4035d61e9",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "98a81e2b6f7912c09d8915858f5b87634b73e4b3a3c1cff43f50482a01eb5303",
+          "metrics": {
+            "control_overlap_pairs": 120,
+            "ontime": 0.75,
+            "routine_aoi_ms": 70.99900000000002,
+            "worst_routine_ms": 150.0,
+            "overlap_pairs": 70,
+            "interference_w_us": 0.0015215454094896982,
+            "switch_j": 0,
+            "grants": 120,
+            "tx_airtime_us": 41472,
+            "charging_j": 0.045000000000000005,
+            "ap_control_j": 0.0004807894964939077,
+            "gateway_j": 0.0013910295408756555,
+            "harvested_j": 0.0,
+            "outages": 9,
+            "peer_bytes": 576
+          },
+          "energy_final_j": {
+            "1": 0.4999340565658818,
+            "2": 0.4999492174244111,
+            "3": 0.4999492174244111,
+            "4": 0.4999492174244111,
+            "5": 0.4999492174244111,
+            "6": 0.4999492174244111,
+            "7": 0.4999631282829404,
+            "8": 0.19997278914147068,
+            "9": 0.4999492174244111,
+            "10": 0.4999492174244111,
+            "11": 0.4999492174244111,
+            "12": 0.4999492174244111,
+            "13": 0.4999492174244111,
+            "14": 0.4999340565658818,
+            "15": 0.4999492174244111,
+            "16": 0.4999492174244111,
+            "17": 0.4999492174244111,
+            "18": 0.4999492174244111,
+            "19": 0.49996237828294043,
+            "20": 0.49996237828294043,
+            "21": 0.4999492174244111,
+            "22": 0.4999492174244111,
+            "23": 0.4999492174244111,
+            "24": 0.49996237828294043,
+            "25": 0.49996237828294043,
+            "26": 0.4999492174244111,
+            "27": 0.4999492174244111,
+            "28": 0.4999492174244111,
+            "29": 0.49996237828294043,
+            "30": 0.0
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1,
+            "3": 2
+          },
+          "events_per_onset": {
+            "0": 4
+          }
+        }
+      },
+      "contrasts": {
+        "control_overlap_pairs": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "ontime": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "routine_aoi_ms": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "worst_routine_ms": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "overlap_pairs": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "interference_w_us": {
+          "BA": 0.0,
+          "CA": 1.5386099377718773e-06,
+          "DC": 0.0,
+          "DB": 1.5386099377718773e-06,
+          "interaction": 0.0
+        },
+        "switch_j": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "grants": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "tx_airtime_us": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "charging_j": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "ap_control_j": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "gateway_j": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "harvested_j": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "outages": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "peer_bytes": {
+          "BA": 576,
+          "CA": 0,
+          "DC": 576,
+          "DB": 0,
+          "interaction": 0
+        }
+      }
+    },
+    "smoke_deadline": {
+      "arms": {
+        "A": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed",
+            "3": "clear_direct",
+            "4": "clear_direct"
+          },
+          "arm": "A",
+          "coordination": false,
+          "active": [
+            false,
+            false
+          ],
+          "policy": "deadline",
+          "codes": null,
+          "trace_hash": "d8df9de9987125027c4aa08f6b63eaff75241b309dc2d9ed108f43e4035d61e9",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "1dc4bfcee305912fe7b4a3f203476f68af673ff9f3f5815c1e0eaa7ac26e4cd0",
+          "metrics": {
+            "control_overlap_pairs": 38,
+            "ontime": 0.75,
+            "routine_aoi_ms": 102.05326666666669,
+            "worst_routine_ms": 150.0,
+            "overlap_pairs": 24,
+            "interference_w_us": 0.0005262069295360769,
+            "switch_j": 0,
+            "grants": 52,
+            "tx_airtime_us": 20480,
+            "charging_j": 0.045000000000000005,
+            "ap_control_j": 0.00021452549712326546,
+            "gateway_j": 0.0008019343411731639,
+            "harvested_j": 0.0,
+            "outages": 7,
+            "peer_bytes": 0
+          },
+          "energy_final_j": {
+            "1": 0.4999487174244115,
+            "2": 0.4999777891414701,
+            "3": 0.49999169999999943,
+            "4": 0.49999169999999943,
+            "5": 0.4999770391414701,
+            "6": 0.4999499674244115,
+            "7": 0.4999777891414701,
+            "8": 0.19997353914147067,
+            "9": 0.4999777891414701,
+            "10": 0.4999631282829408,
+            "11": 0.4999638782829408,
+            "12": 0.4999777891414701,
+            "13": 0.49999169999999943,
+            "14": 0.4999618782829408,
+            "15": 0.4999777891414701,
+            "16": 0.4999770391414701,
+            "17": 0.4999638782829408,
+            "18": 0.4999777891414701,
+            "19": 0.4999777891414701,
+            "20": 0.4999777891414701,
+            "21": 0.4999631282829408,
+            "22": 0.4999631282829408,
+            "23": 0.4999770391414701,
+            "24": 0.4999631282829408,
+            "25": 0.4999631282829408,
+            "26": 0.4999777891414701,
+            "27": 0.4999638782829408,
+            "28": 0.4999777891414701,
+            "29": 0.4999638782829408,
+            "30": 0.0
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1,
+            "3": 2
+          },
+          "events_per_onset": {
+            "0": 4
+          }
+        },
+        "B": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed",
+            "3": "clear_direct",
+            "4": "clear_direct"
+          },
+          "arm": "B",
+          "coordination": true,
+          "active": [
+            false,
+            false
+          ],
+          "policy": "deadline",
+          "codes": null,
+          "trace_hash": "d8df9de9987125027c4aa08f6b63eaff75241b309dc2d9ed108f43e4035d61e9",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "fcb0cbc2903874404805b0ae3b521afd5fb7e2abc51e6936e0994d5d98bd7418",
+          "metrics": {
+            "control_overlap_pairs": 16,
+            "ontime": 0.75,
+            "routine_aoi_ms": 101.80257777777781,
+            "worst_routine_ms": 150.0,
+            "overlap_pairs": 9,
+            "interference_w_us": 0.00023215448151577575,
+            "switch_j": 0,
+            "grants": 46,
+            "tx_airtime_us": 20480,
+            "charging_j": 0.045000000000000005,
+            "ap_control_j": 0.0001955967767888597,
+            "gateway_j": 0.0007974343411731643,
+            "harvested_j": 0.0,
+            "outages": 7,
+            "peer_bytes": 576
+          },
+          "energy_final_j": {
+            "1": 0.4999487174244113,
+            "2": 0.49997778914146995,
+            "3": 0.49999169999999926,
+            "4": 0.49999169999999926,
+            "5": 0.49997703914146996,
+            "6": 0.49994996742441133,
+            "7": 0.49997778914146995,
+            "8": 0.19996112828294133,
+            "9": 0.49999169999999926,
+            "10": 0.49996387828294064,
+            "11": 0.49996387828294064,
+            "12": 0.49997778914146995,
+            "13": 0.49999169999999926,
+            "14": 0.49996187828294064,
+            "15": 0.49997778914146995,
+            "16": 0.49997703914146996,
+            "17": 0.49996387828294064,
+            "18": 0.49997778914146995,
+            "19": 0.49997778914146995,
+            "20": 0.49997778914146995,
+            "21": 0.49996387828294064,
+            "22": 0.49996387828294064,
+            "23": 0.49997778914146995,
+            "24": 0.49996312828294065,
+            "25": 0.49996312828294065,
+            "26": 0.49997778914146995,
+            "27": 0.49996387828294064,
+            "28": 0.49997778914146995,
+            "29": 0.49996387828294064,
+            "30": 0.0
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1,
+            "3": 2
+          },
+          "events_per_onset": {
+            "0": 4
+          }
+        },
+        "C": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed",
+            "3": "clear_direct",
+            "4": "clear_direct"
+          },
+          "arm": "C",
+          "coordination": false,
+          "active": [
+            true,
+            true
+          ],
+          "policy": "deadline",
+          "codes": null,
+          "trace_hash": "d8df9de9987125027c4aa08f6b63eaff75241b309dc2d9ed108f43e4035d61e9",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "3547585561ff276c5b19df52bd8adf0e88568de3fd2a4dc7cb6a58270cf9945b",
+          "metrics": {
+            "control_overlap_pairs": 38,
+            "ontime": 0.75,
+            "routine_aoi_ms": 102.05326666666669,
+            "worst_routine_ms": 150.0,
+            "overlap_pairs": 24,
+            "interference_w_us": 0.0005270678276590481,
+            "switch_j": 0,
+            "grants": 52,
+            "tx_airtime_us": 20480,
+            "charging_j": 0.045000000000000005,
+            "ap_control_j": 0.00021452549712326546,
+            "gateway_j": 0.0008019343411731639,
+            "harvested_j": 0.0,
+            "outages": 7,
+            "peer_bytes": 0
+          },
+          "energy_final_j": {
+            "1": 0.4999487174244115,
+            "2": 0.4999777891414701,
+            "3": 0.49999169999999943,
+            "4": 0.49999169999999943,
+            "5": 0.4999770391414701,
+            "6": 0.4999499674244115,
+            "7": 0.4999777891414701,
+            "8": 0.19997353914147067,
+            "9": 0.4999777891414701,
+            "10": 0.4999631282829408,
+            "11": 0.4999638782829408,
+            "12": 0.4999777891414701,
+            "13": 0.49999169999999943,
+            "14": 0.4999618782829408,
+            "15": 0.4999777891414701,
+            "16": 0.4999770391414701,
+            "17": 0.4999638782829408,
+            "18": 0.4999777891414701,
+            "19": 0.4999777891414701,
+            "20": 0.4999777891414701,
+            "21": 0.4999631282829408,
+            "22": 0.4999631282829408,
+            "23": 0.4999770391414701,
+            "24": 0.4999631282829408,
+            "25": 0.4999631282829408,
+            "26": 0.4999777891414701,
+            "27": 0.4999638782829408,
+            "28": 0.4999777891414701,
+            "29": 0.4999638782829408,
+            "30": 0.0
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1,
+            "3": 2
+          },
+          "events_per_onset": {
+            "0": 4
+          }
+        },
+        "D": {
+          "obstruction_class": {
+            "1": "clear_direct",
+            "2": "recoverable_observed",
+            "3": "clear_direct",
+            "4": "clear_direct"
+          },
+          "arm": "D",
+          "coordination": true,
+          "active": [
+            true,
+            true
+          ],
+          "policy": "deadline",
+          "codes": null,
+          "trace_hash": "d8df9de9987125027c4aa08f6b63eaff75241b309dc2d9ed108f43e4035d61e9",
+          "config_hash": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f",
+          "physical_hash": "81c4732ec4e19f090d95586e8abc1b37fad53a67a2638b1856c68df3f2b9fff8",
+          "metrics": {
+            "control_overlap_pairs": 16,
+            "ontime": 0.75,
+            "routine_aoi_ms": 101.80257777777781,
+            "worst_routine_ms": 150.0,
+            "overlap_pairs": 9,
+            "interference_w_us": 0.00023222740351626096,
+            "switch_j": 0,
+            "grants": 46,
+            "tx_airtime_us": 20480,
+            "charging_j": 0.045000000000000005,
+            "ap_control_j": 0.0001955967767888597,
+            "gateway_j": 0.0007974343411731643,
+            "harvested_j": 0.0,
+            "outages": 7,
+            "peer_bytes": 576
+          },
+          "energy_final_j": {
+            "1": 0.4999487174244113,
+            "2": 0.49997778914146995,
+            "3": 0.49999169999999926,
+            "4": 0.49999169999999926,
+            "5": 0.49997703914146996,
+            "6": 0.49994996742441133,
+            "7": 0.49997778914146995,
+            "8": 0.19996112828294133,
+            "9": 0.49999169999999926,
+            "10": 0.49996387828294064,
+            "11": 0.49996387828294064,
+            "12": 0.49997778914146995,
+            "13": 0.49999169999999926,
+            "14": 0.49996187828294064,
+            "15": 0.49997778914146995,
+            "16": 0.49997703914146996,
+            "17": 0.49996387828294064,
+            "18": 0.49997778914146995,
+            "19": 0.49997778914146995,
+            "20": 0.49997778914146995,
+            "21": 0.49996387828294064,
+            "22": 0.49996387828294064,
+            "23": 0.49997778914146995,
+            "24": 0.49996312828294065,
+            "25": 0.49996312828294065,
+            "26": 0.49997778914146995,
+            "27": 0.49996387828294064,
+            "28": 0.49997778914146995,
+            "29": 0.49996387828294064,
+            "30": 0.0
+          },
+          "events_per_ap": {
+            "1": 1,
+            "2": 1,
+            "3": 2
+          },
+          "events_per_onset": {
+            "0": 4
+          }
+        }
+      },
+      "contrasts": {
+        "control_overlap_pairs": {
+          "BA": -22,
+          "CA": 0,
+          "DC": -22,
+          "DB": 0,
+          "interaction": 0
+        },
+        "ontime": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "routine_aoi_ms": {
+          "BA": -0.25068888888887386,
+          "CA": 0.0,
+          "DC": -0.25068888888887386,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "worst_routine_ms": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "overlap_pairs": {
+          "BA": -15,
+          "CA": 0,
+          "DC": -15,
+          "DB": 0,
+          "interaction": 0
+        },
+        "interference_w_us": {
+          "BA": -0.00029405244802030114,
+          "CA": 8.608981229711642e-07,
+          "DC": -0.00029484042414278707,
+          "DB": 7.292200048520498e-08,
+          "interaction": -7.879761224859321e-07
+        },
+        "switch_j": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "grants": {
+          "BA": -6,
+          "CA": 0,
+          "DC": -6,
+          "DB": 0,
+          "interaction": 0
+        },
+        "tx_airtime_us": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "charging_j": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "ap_control_j": {
+          "BA": -1.8928720334405764e-05,
+          "CA": 0.0,
+          "DC": -1.8928720334405764e-05,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "gateway_j": {
+          "BA": -4.499999999999513e-06,
+          "CA": 0.0,
+          "DC": -4.499999999999513e-06,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "harvested_j": {
+          "BA": 0.0,
+          "CA": 0.0,
+          "DC": 0.0,
+          "DB": 0.0,
+          "interaction": 0.0
+        },
+        "outages": {
+          "BA": 0,
+          "CA": 0,
+          "DC": 0,
+          "DB": 0,
+          "interaction": 0
+        },
+        "peer_bytes": {
+          "BA": 576,
+          "CA": 0,
+          "DC": 576,
+          "DB": 0,
+          "interaction": 0
+        }
+      }
+    }
+  },
+  "sweep": [
+    {
+      "name": "off",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            0.0,
+            0.0
+          ],
+          "total_w": 6.036705406956823e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            0.0,
+            0.0
+          ],
+          "total_w": 6.712457009055738e-10
+        }
+      },
+      "rx_w": 6.712457009055739e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.186828726342801e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "62abd9074e86b7de2729732001c18546d16037aa6da139253b02546d1cb1cdf0",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 0,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "off_commands",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            0.0,
+            0.0
+          ],
+          "total_w": 6.036705406956823e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            0.0,
+            0.0
+          ],
+          "total_w": 6.712457009055738e-10
+        }
+      },
+      "rx_w": 6.712457009055739e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.186828726342801e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "62abd9074e86b7de2729732001c18546d16037aa6da139253b02546d1cb1cdf0",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 0,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "ris2_only",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            0.0,
+            3.8474860014904756e-12
+          ],
+          "total_w": 5.870457029140852e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            0.0,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.710267235318904e-10
+        }
+      },
+      "rx_w": 6.710267235318903e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.1794484592284705e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "a3b1a7108e9020531e2afbb185bc34e3955ca507985e74c1fc9a2cbf985553eb",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 0,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code00",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              -6.919364653711416e-06,
+              -1.5544957226161205e-05
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            1.447616511871062e-11,
+            3.8474860014904756e-12
+          ],
+          "total_w": 5.305943870339366e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              -1.8595586775623736e-06,
+              1.2203647537411137e-06
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            1.24269266504114e-13,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.646260064963504e-10
+        }
+      },
+      "rx_w": 6.646260064963503e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.178719931969689e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "7fa79596ade65c3aa0066f68c04159c4b08c1c01ffea3144ef1210d3f3b83403",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 0,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code01",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              -9.946766001010343e-07,
+              -1.7823990386793107e-06
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            2.0831639359367418e-13,
+            3.8474860014904756e-12
+          ],
+          "total_w": 5.8007516866149624e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              5.344578335724065e-07,
+              -2.8580749168136447e-07
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            9.226940013599725e-15,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.723904107591115e-10
+        }
+      },
+      "rx_w": 6.723904107591115e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.1744927222806127e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "d54416e21eab003c664b862e19610e3cf0700e225dd45b5873ec6cf3ca5eab42",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 1e-06,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code02",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              -1.7674971014209406e-07,
+              -2.6196758323781457e-06
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            3.4469709633907226e-13,
+            3.8474860014904756e-12
+          ],
+          "total_w": 5.790559425436017e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              5.303496854733651e-07,
+              -2.4871571993723613e-07
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            8.619043403527074e-15,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.72099489911584e-10
+        }
+      },
+      "rx_w": 6.720994899115839e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.1819638524676017e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "c2e6ea3e5c654a7d18b11189eb9e4aad684df3ad286e62018763b4ae0ed33e63",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 1e-06,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code03",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              -5.662417608846127e-06,
+              -1.2630940688090309e-05
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            9.580181792151299e-12,
+            3.8474860014904756e-12
+          ],
+          "total_w": 5.40888056058799e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              4.4928434130032086e-07,
+              -3.050243949285389e-07
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            7.407460167803144e-15,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.72692232328795e-10
+        }
+      },
+      "rx_w": 6.726922323287949e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.171416339407758e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "8a40e7adcbb867624f638cb37f2c88d1afee8089eecf8e78dd2f198bd6de6118",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 1e-06,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code04",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              -6.521231850803961e-07,
+              -6.633582475567642e-07
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            4.32654406560491e-14,
+            3.8474860014904756e-12
+          ],
+          "total_w": 5.839541643963492e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              -6.74986071423889e-06,
+              4.450531817436212e-06
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            1.6419662330812892e-12,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.488170968039021e-10
+        }
+      },
+      "rx_w": 6.48817096803902e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.1725360443936505e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "9af8f79295699adf8fbdba216d7e7984d28f0ffa2e4a33e00485b72177ee86d2",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 1e-06,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code05",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              -1.3720346438675304e-06,
+              -2.180237407573353e-06
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            3.317957108677438e-13,
+            3.8474860014904756e-12
+          ],
+          "total_w": 5.782548947601058e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              -1.7536616719819886e-06,
+              1.4848730417684045e-06
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            1.3263205489637546e-13,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.623268026986783e-10
+        }
+      },
+      "rx_w": 6.623268026986783e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.1697058948134175e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "3754356d643d8bd046c1cfbd3560d27c999227119157a7385ba883fc69e39978",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 1e-06,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code06",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              6.203222840286937e-06,
+              1.314490049528012e-05
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            1.0563419131853654e-11,
+            3.8474860014904756e-12
+          ],
+          "total_w": 6.376786139087623e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              7.775049253257159e-06,
+              -5.4890781149245954e-06
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            2.275301128497172e-12,
+            5.0674581251565285e-17
+          ],
+          "total_w": 7.036846763007954e-10
+        }
+      },
+      "rx_w": 7.036846763007954e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.1629198243287987e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "da6ce444e3e34e7780b9c87ac751fb6b1a8710e372e367ed030224ff33d278c1",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 1e-06,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code07",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              -7.76099720993019e-07,
+              -1.3982907525743626e-06
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            1.2787739028302096e-13,
+            3.8474860014904756e-12
+          ],
+          "total_w": 5.815811674611741e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              1.4839065249485903e-06,
+              -1.2639759092266034e-06
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            9.544198032423105e-14,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.786563153000742e-10
+        }
+      },
+      "rx_w": 6.786563153000741e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.1814996158278624e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "214cad79aa3fb6ca7bf6c56d9a7213275777a54b4274c8d65f8f2beb93348f6a",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 1e-06,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code08",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              -3.743353130567616e-06,
+              -8.212636496730327e-06
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            4.0730045443778686e-12,
+            3.8474860014904756e-12
+          ],
+          "total_w": 5.567104069772306e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              2.5814363925573784e-06,
+              -2.136529625671939e-06
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            2.8204899385716136e-13,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.839155337966342e-10
+        }
+      },
+      "rx_w": 6.839155337966342e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.176380993329934e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "d24f9ac6cd999c3bca414cb120a631a244fe7c354266ea7eed2266823350174e",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 1e-06,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code09",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              4.0527367861327745e-07,
+              7.197929334069836e-07
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            3.4117431077968424e-14,
+            3.8474860014904756e-12
+          ],
+          "total_w": 5.898787525697241e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              3.27457931413282e-07,
+              -3.202029288690829e-07
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            5.268898126355588e-15,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.730256752538084e-10
+        }
+      },
+      "rx_w": 6.730256752538083e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.185590015056356e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "65bf6d018314d93bcd930b79d412647b7d52db0c04b13598f74efd5ad3c714de",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 1e-06,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code10",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              -3.2628166776656084e-06,
+              -7.236002273944094e-06
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            3.1502850790288473e-12,
+            3.8474860014904756e-12
+          ],
+          "total_w": 5.603359794383658e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              -1.5562478535391086e-06,
+              1.097983328183555e-06
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            9.11180465694893e-14,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.650421389869114e-10
+        }
+      },
+      "rx_w": 6.650421389869113e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.1982425255398245e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "aca02ce56a31e00b76b038e1d6a6d556321be231581a39d0c9bf16c4c8062ac4",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 1e-06,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code11",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              7.805717913631944e-07,
+              3.5801562436073495e-07
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            3.687337543791766e-14,
+            3.8474860014904756e-12
+          ],
+          "total_w": 5.894710712096099e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              -5.972130784466803e-07,
+              5.411000614108837e-07
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            1.6313515192998762e-14,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.677509511230427e-10
+        }
+      },
+      "rx_w": 6.677509511230427e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.18225264425742e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "e8f726eec856453bcc07a5761c67fb02d19bc0871b6d556e773da08af4affcd3",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 1e-06,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code12",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              6.0994987784018665e-06,
+              1.3939045898238887e-05
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            1.1575044295046811e-11,
+            3.8474860014904756e-12
+          ],
+          "total_w": 6.399367330922694e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              -4.359242722155678e-06,
+              3.1707300329999254e-06
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            7.298669353892071e-13,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.539746277204639e-10
+        }
+      },
+      "rx_w": 6.539746277204639e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.1814359358100544e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "f8e9798510a6c8b7c1c32a99c49f53f2be4c9c2c69961b8e158c3cfaf7c56b38",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 1e-06,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code13",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              2.594147534367517e-06,
+              7.314417925708414e-06
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            3.011515551099482e-12,
+            3.8474860014904756e-12
+          ],
+          "total_w": 6.134311854673274e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              4.921266994018261e-07,
+              -3.675911714412487e-07
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            9.477647867057994e-15,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.731209712513663e-10
+        }
+      },
+      "rx_w": 6.731209712513663e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.1838978600778116e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "c9cd7153d9b88f9228359da12f70efe42b8f26dec01d4932fae4a5bc02061146",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 1e-06,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code14",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              1.391116839038652e-05,
+              3.0032494942157455e-05
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            5.477356792182012e-11,
+            3.8474860014904756e-12
+          ],
+          "total_w": 7.053338558615942e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              -6.305906602294774e-06,
+              4.327106056404846e-06
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            1.4691597948090891e-12,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.488550933558534e-10
+        }
+      },
+      "rx_w": 6.488550933558534e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.226035993233867e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "727c55dfcebbb28145aa9b8b07ebcb6a217063e622ad338e0596ccf76d1957d9",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 1e-06,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    },
+    {
+      "name": "code15",
+      "paths": {
+        "2.4GHz": {
+          "fields": [
+            [
+              0.00017125466388969292,
+              0.0003023341665031671
+            ],
+            [
+              5.408900898520668e-06,
+              1.2183298578322551e-05
+            ],
+            [
+              3.92090499699118e-06,
+              -7.847051932692882e-06
+            ]
+          ],
+          "path_w": [
+            6.036705406956823e-09,
+            8.8844486589287e-12,
+            3.8474860014904756e-12
+          ],
+          "total_w": 6.332874651422865e-09
+        },
+        "5GHz": {
+          "fields": [
+            [
+              -3.497897006189565e-05,
+              -0.00015968482810455327
+            ],
+            [
+              9.769193992683854e-07,
+              -8.596457179707826e-07
+            ],
+            [
+              4.100956322707055e-08,
+              1.831958351134924e-08
+            ]
+          ],
+          "path_w": [
+            6.712457009055738e-10,
+            4.253533717411032e-14,
+            5.0674581251565285e-17
+          ],
+          "total_w": 6.762500275966439e-10
+        }
+      },
+      "rx_w": 6.762500275966439e-10,
+      "decoded": true,
+      "probability": 1.0,
+      "arrival_us": 2812,
+      "incident_w": 3.188906032356529e-07,
+      "stored_dc_j": 0.0,
+      "physical_hash": "16a8f91c9a449d9905cafc63a6697b274597d00a60a7328ff2fe96b69507e36d",
+      "control_overlap_pairs": 0,
+      "ontime": 1.0,
+      "routine_aoi_ms": 100.0,
+      "worst_routine_ms": 100.0,
+      "overlap_pairs": 0,
+      "interference_w_us": 0.0,
+      "switch_j": 1e-06,
+      "grants": 0,
+      "tx_airtime_us": 512,
+      "charging_j": 0.029999999999999995,
+      "ap_control_j": 1.2619146889603866e-06,
+      "gateway_j": 0.00019516085852932873,
+      "harvested_j": 0.0,
+      "outages": 0,
+      "peer_bytes": 0
+    }
+  ],
+  "usable_j": 3e-07,
+  "geometry": [
+    true,
+    false,
+    false
+  ],
+  "moved": [
+    {
+      "time_us": 100000,
+      "kind": "decision",
+      "ap": 2,
+      "intended": [
+        8
+      ],
+      "actual": [
+        0,
+        8
+      ],
+      "peer_senders": [
+        1,
+        3
+      ]
+    },
+    {
+      "time_us": 150000,
+      "kind": "decision",
+      "ap": 2,
+      "intended": [
+        8
+      ],
+      "actual": [
+        0,
+        8
+      ],
+      "peer_senders": [
+        1,
+        3
+      ]
+    }
+  ],
+  "gates": {
+    "coord_positive": true,
+    "coord_negative": true,
+    "ris_geometry": true,
+    "ris_positive": false,
+    "ris_negative": true,
+    "ris_margin_positive": true
+  }
+}

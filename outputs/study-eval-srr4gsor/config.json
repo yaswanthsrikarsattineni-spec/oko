@@ -1,0 +1,11 @@
+{
+  "arm": "D",
+  "checkpoint": "outputs/study-cuda-mrfbfsmd/D-shared-1.pt",
+  "policy": null,
+  "split": "validation",
+  "seeds": [
+    7300,
+    7300
+  ],
+  "profile": "e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f"
+}

@@ -1,0 +1,195 @@
+........................................................................ [ 58%]
+............F..F.F.................................                      [100%]
+=================================== FAILURES ===================================
+______________________ test_verify_passes_on_real_receipt ______________________
+
+cfg = WardConfig(profile_name='synthetic_v0', locked={'ward_L_m': 20.0, 'ward_W_m': 10.0, 'ward_H_m': 3.5, 'floor_area_m2': ...1000, 'server_receipt_delay_us': 500}, source_path='/home/yaswanth-srikar-sattineni/ward-rl/configs/synthetic_v0.yaml')
+
+    def test_verify_passes_on_real_receipt(cfg):
+>       receipt = verify_receipt(cfg, RECEIPT, _full_profile(), _smoke_profile())
+
+tests/test_readiness.py:56: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+cfg = WardConfig(profile_name='synthetic_v0', locked={'ward_L_m': 20.0, 'ward_W_m': 10.0, 'ward_H_m': 3.5, 'floor_area_m2': ...1000, 'server_receipt_delay_us': 500}, source_path='/home/yaswanth-srikar-sattineni/ward-rl/configs/synthetic_v0.yaml')
+receipt_path = PosixPath('/home/yaswanth-srikar-sattineni/ward-rl/outputs/smoke_gpu/smoke_report.json')
+full_profile = TrainProfile(name='full_v1', rollout_steps=200, updates=500, minibatch_size=16, ppo_epochs=2, seed=10, out_dir=PosixPa...uns/full_v1_seed10'), save_every=10, patient_whitelist={1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18})
+smoke_profile = TrainProfile(name='gpu_smoke', rollout_steps=64, updates=2, minibatch_size=16, ppo_epochs=2, seed=0, out_dir=PosixPath('outputs/smoke_gpu'), save_every=1, patient_whitelist=None)
+
+    def verify_receipt(
+        cfg: WardConfig,
+        receipt_path: Path,
+        full_profile: TrainProfile,
+        smoke_profile: TrainProfile,
+    ) -> dict:
+        """Return receipt on pass; raise ReadinessError on any fail."""
+        receipt_path = Path(receipt_path)
+        if not receipt_path.exists():
+            raise ReadinessError(f"receipt not found: {receipt_path}")
+        try:
+            receipt = json.loads(receipt_path.read_text())
+        except Exception as e:
+            raise ReadinessError(f"receipt unreadable: {type(e).__name__}: {e}")
+    
+        # 1. Config hash
+        if receipt.get("config_hash") != cfg.hash():
+            raise ReadinessError(
+                f"config hash mismatch: receipt {receipt.get('config_hash')!r} "
+                f"vs current {cfg.hash()!r}"
+            )
+    
+        # 2. Code fingerprint
+        current = code_fingerprint()
+        for k, v in receipt.get("code_fingerprint", {}).items():
+            if current.get(k) != v:
+>               raise ReadinessError(f"code fingerprint mismatch on {k}: {v!r} vs {current.get(k)!r}")
+E               wardrl.readiness.ReadinessError: code fingerprint mismatch on platform: 'Linux-7.0.0-44-generic-x86_64-with-glibc2.43' vs 'Linux-7.0.0-48-generic-x86_64-with-glibc2.43'
+
+wardrl/readiness.py:98: ReadinessError
+_____________________ test_fails_on_false_mandatory_check ______________________
+
+cfg = WardConfig(profile_name='synthetic_v0', locked={'ward_L_m': 20.0, 'ward_W_m': 10.0, 'ward_H_m': 3.5, 'floor_area_m2': ...1000, 'server_receipt_delay_us': 500}, source_path='/home/yaswanth-srikar-sattineni/ward-rl/configs/synthetic_v0.yaml')
+tmp_path = PosixPath('/tmp/pytest-of-yaswanth-srikar-sattineni/pytest-1/test_fails_on_false_mandatory_0')
+
+    def test_fails_on_false_mandatory_check(cfg, tmp_path):
+        data = json.loads(RECEIPT.read_text())
+        data["checks"]["deterministic_replay"] = False
+        p = tmp_path / "bad.json"
+        p.write_text(json.dumps(data))
+        with pytest.raises(ReadinessError, match="mandatory checks not true"):
+>           verify_receipt(cfg, p, _full_profile(), _smoke_profile())
+
+tests/test_readiness.py:82: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+cfg = WardConfig(profile_name='synthetic_v0', locked={'ward_L_m': 20.0, 'ward_W_m': 10.0, 'ward_H_m': 3.5, 'floor_area_m2': ...1000, 'server_receipt_delay_us': 500}, source_path='/home/yaswanth-srikar-sattineni/ward-rl/configs/synthetic_v0.yaml')
+receipt_path = PosixPath('/tmp/pytest-of-yaswanth-srikar-sattineni/pytest-1/test_fails_on_false_mandatory_0/bad.json')
+full_profile = TrainProfile(name='full_v1', rollout_steps=200, updates=500, minibatch_size=16, ppo_epochs=2, seed=10, out_dir=PosixPa...uns/full_v1_seed10'), save_every=10, patient_whitelist={1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18})
+smoke_profile = TrainProfile(name='gpu_smoke', rollout_steps=64, updates=2, minibatch_size=16, ppo_epochs=2, seed=0, out_dir=PosixPath('outputs/smoke_gpu'), save_every=1, patient_whitelist=None)
+
+    def verify_receipt(
+        cfg: WardConfig,
+        receipt_path: Path,
+        full_profile: TrainProfile,
+        smoke_profile: TrainProfile,
+    ) -> dict:
+        """Return receipt on pass; raise ReadinessError on any fail."""
+        receipt_path = Path(receipt_path)
+        if not receipt_path.exists():
+            raise ReadinessError(f"receipt not found: {receipt_path}")
+        try:
+            receipt = json.loads(receipt_path.read_text())
+        except Exception as e:
+            raise ReadinessError(f"receipt unreadable: {type(e).__name__}: {e}")
+    
+        # 1. Config hash
+        if receipt.get("config_hash") != cfg.hash():
+            raise ReadinessError(
+                f"config hash mismatch: receipt {receipt.get('config_hash')!r} "
+                f"vs current {cfg.hash()!r}"
+            )
+    
+        # 2. Code fingerprint
+        current = code_fingerprint()
+        for k, v in receipt.get("code_fingerprint", {}).items():
+            if current.get(k) != v:
+>               raise ReadinessError(f"code fingerprint mismatch on {k}: {v!r} vs {current.get(k)!r}")
+E               wardrl.readiness.ReadinessError: code fingerprint mismatch on platform: 'Linux-7.0.0-44-generic-x86_64-with-glibc2.43' vs 'Linux-7.0.0-48-generic-x86_64-with-glibc2.43'
+
+wardrl/readiness.py:98: ReadinessError
+
+During handling of the above exception, another exception occurred:
+
+cfg = WardConfig(profile_name='synthetic_v0', locked={'ward_L_m': 20.0, 'ward_W_m': 10.0, 'ward_H_m': 3.5, 'floor_area_m2': ...1000, 'server_receipt_delay_us': 500}, source_path='/home/yaswanth-srikar-sattineni/ward-rl/configs/synthetic_v0.yaml')
+tmp_path = PosixPath('/tmp/pytest-of-yaswanth-srikar-sattineni/pytest-1/test_fails_on_false_mandatory_0')
+
+    def test_fails_on_false_mandatory_check(cfg, tmp_path):
+        data = json.loads(RECEIPT.read_text())
+        data["checks"]["deterministic_replay"] = False
+        p = tmp_path / "bad.json"
+        p.write_text(json.dumps(data))
+>       with pytest.raises(ReadinessError, match="mandatory checks not true"):
+E       AssertionError: Regex pattern did not match.
+E        Regex: 'mandatory checks not true'
+E        Input: "code fingerprint mismatch on platform: 'Linux-7.0.0-44-generic-x86_64-with-glibc2.43' vs 'Linux-7.0.0-48-generic-x86_64-with-glibc2.43'"
+
+tests/test_readiness.py:81: AssertionError
+____________________ test_fails_on_undeclared_profile_diff _____________________
+
+cfg = WardConfig(profile_name='synthetic_v0', locked={'ward_L_m': 20.0, 'ward_W_m': 10.0, 'ward_H_m': 3.5, 'floor_area_m2': ...1000, 'server_receipt_delay_us': 500}, source_path='/home/yaswanth-srikar-sattineni/ward-rl/configs/synthetic_v0.yaml')
+
+    def test_fails_on_undeclared_profile_diff(cfg):
+        """Changing minibatch_size is not allowed and must fail."""
+        bad = _full_profile()
+        bad = TrainProfile(
+            name=bad.name, rollout_steps=bad.rollout_steps, updates=bad.updates,
+            minibatch_size=64,   # <-- not in allowlist
+            ppo_epochs=bad.ppo_epochs, seed=bad.seed, out_dir=bad.out_dir,
+            save_every=bad.save_every, patient_whitelist=bad.patient_whitelist,
+        )
+        with pytest.raises(ReadinessError, match="undeclared profile"):
+>           verify_receipt(cfg, RECEIPT, bad, _smoke_profile())
+
+tests/test_readiness.py:104: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+cfg = WardConfig(profile_name='synthetic_v0', locked={'ward_L_m': 20.0, 'ward_W_m': 10.0, 'ward_H_m': 3.5, 'floor_area_m2': ...1000, 'server_receipt_delay_us': 500}, source_path='/home/yaswanth-srikar-sattineni/ward-rl/configs/synthetic_v0.yaml')
+receipt_path = PosixPath('/home/yaswanth-srikar-sattineni/ward-rl/outputs/smoke_gpu/smoke_report.json')
+full_profile = TrainProfile(name='full_v1', rollout_steps=200, updates=500, minibatch_size=64, ppo_epochs=2, seed=10, out_dir=PosixPa...uns/full_v1_seed10'), save_every=10, patient_whitelist={1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18})
+smoke_profile = TrainProfile(name='gpu_smoke', rollout_steps=64, updates=2, minibatch_size=16, ppo_epochs=2, seed=0, out_dir=PosixPath('outputs/smoke_gpu'), save_every=1, patient_whitelist=None)
+
+    def verify_receipt(
+        cfg: WardConfig,
+        receipt_path: Path,
+        full_profile: TrainProfile,
+        smoke_profile: TrainProfile,
+    ) -> dict:
+        """Return receipt on pass; raise ReadinessError on any fail."""
+        receipt_path = Path(receipt_path)
+        if not receipt_path.exists():
+            raise ReadinessError(f"receipt not found: {receipt_path}")
+        try:
+            receipt = json.loads(receipt_path.read_text())
+        except Exception as e:
+            raise ReadinessError(f"receipt unreadable: {type(e).__name__}: {e}")
+    
+        # 1. Config hash
+        if receipt.get("config_hash") != cfg.hash():
+            raise ReadinessError(
+                f"config hash mismatch: receipt {receipt.get('config_hash')!r} "
+                f"vs current {cfg.hash()!r}"
+            )
+    
+        # 2. Code fingerprint
+        current = code_fingerprint()
+        for k, v in receipt.get("code_fingerprint", {}).items():
+            if current.get(k) != v:
+>               raise ReadinessError(f"code fingerprint mismatch on {k}: {v!r} vs {current.get(k)!r}")
+E               wardrl.readiness.ReadinessError: code fingerprint mismatch on platform: 'Linux-7.0.0-44-generic-x86_64-with-glibc2.43' vs 'Linux-7.0.0-48-generic-x86_64-with-glibc2.43'
+
+wardrl/readiness.py:98: ReadinessError
+
+During handling of the above exception, another exception occurred:
+
+cfg = WardConfig(profile_name='synthetic_v0', locked={'ward_L_m': 20.0, 'ward_W_m': 10.0, 'ward_H_m': 3.5, 'floor_area_m2': ...1000, 'server_receipt_delay_us': 500}, source_path='/home/yaswanth-srikar-sattineni/ward-rl/configs/synthetic_v0.yaml')
+
+    def test_fails_on_undeclared_profile_diff(cfg):
+        """Changing minibatch_size is not allowed and must fail."""
+        bad = _full_profile()
+        bad = TrainProfile(
+            name=bad.name, rollout_steps=bad.rollout_steps, updates=bad.updates,
+            minibatch_size=64,   # <-- not in allowlist
+            ppo_epochs=bad.ppo_epochs, seed=bad.seed, out_dir=bad.out_dir,
+            save_every=bad.save_every, patient_whitelist=bad.patient_whitelist,
+        )
+>       with pytest.raises(ReadinessError, match="undeclared profile"):
+E       AssertionError: Regex pattern did not match.
+E        Regex: 'undeclared profile'
+E        Input: "code fingerprint mismatch on platform: 'Linux-7.0.0-44-generic-x86_64-with-glibc2.43' vs 'Linux-7.0.0-48-generic-x86_64-with-glibc2.43'"
+
+tests/test_readiness.py:103: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_readiness.py::test_verify_passes_on_real_receipt - wardrl.r...
+FAILED tests/test_readiness.py::test_fails_on_false_mandatory_check - Asserti...
+FAILED tests/test_readiness.py::test_fails_on_undeclared_profile_diff - Asser...
+3 failed, 120 passed, 1 deselected in 2.59s

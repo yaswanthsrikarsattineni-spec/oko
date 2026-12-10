@@ -1,0 +1,11 @@
+{
+  "run_id": "depleted_gateway_seed0",
+  "files": {
+    "transmissions": "transmissions.parquet",
+    "receipts": "receipts.parquet"
+  },
+  "counts": {
+    "transmissions": 59,
+    "receipts": 58
+  }
+}

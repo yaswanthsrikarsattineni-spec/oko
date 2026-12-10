@@ -1,0 +1,11 @@
+{
+  "run_id": "two_simultaneous_alerts_seed0",
+  "files": {
+    "transmissions": "transmissions.parquet",
+    "receipts": "receipts.parquet"
+  },
+  "counts": {
+    "transmissions": 62,
+    "receipts": 62
+  }
+}

@@ -18,7 +18,9 @@ class Server:
     duplicate=True and do not refresh freshness.
     """
 
-    def __init__(self, engine: EventEngine, run_id: str, receipt_delay_us: int = 1000):
+    def __init__(self, engine: EventEngine, run_id: str, receipt_delay_us: int = 1000,
+                 use_capture_time: bool = False):
+        self.use_capture_time = use_capture_time
         self.engine = engine
         self.run_id = run_id
         self.receipt_delay_us = receipt_delay_us
@@ -36,10 +38,11 @@ class Server:
         arrival = self.engine.now_us
         if not duplicate:
             self._seen.add(key)
+            sample_time = msg.capture_time_us if self.use_capture_time else msg.generation_time_us
             for sid in msg.stream_ids:
                 st = self.streams[sid]
-                if msg.generation_time_us > st.last_generation_us:
-                    st.last_generation_us = msg.generation_time_us
+                if sample_time > st.last_generation_us:
+                    st.last_generation_us = sample_time
                     st.last_arrival_us = arrival
         rec = ReceiptRecord(
             run_id=msg.run_id,

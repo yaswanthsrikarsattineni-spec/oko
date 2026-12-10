@@ -1,0 +1,217 @@
+{
+  "device": "cpu",
+  "hardware": "CPU",
+  "torch": "2.6.0+cu124",
+  "revision": "a105eecd714a2e8f4dd3d390fc7ce67d09433269",
+  "source_hashes": {
+    "wardrl/heuristic.py": "2dc4dcb4910ff6f1d786bbc52874f19be92e314739452202081deb3371d068d0",
+    "wardrl/evaluate.py": "95ba593ea35098e802b390b217c01f245845829bd319e9f0fe095052a512ae0f",
+    "wardrl/physics_config.py": "3a61a55e6a35245062585b691d3c735768f7b7200e7c46e16748a1f0a0977cce",
+    "wardrl/types.py": "4e30dcc8ac7cf0f672076bf35ceb59fa4e6659deceb3714f2b3c6702428c4840",
+    "wardrl/train.py": "f961dffd711a91bf21c2919a126d98a5c136b686853cfc02663c3a43ed3ebf95",
+    "wardrl/env.py": "2f9c9ba9bb2211b36a329997f82fc02377975b43ad2b6038c4729ae718e96016",
+    "wardrl/scenarios.py": "6c37e33efe0b92ce0592d8619ce109f26d4bdc140ed8b7c8fff2bcfbf09ddb37",
+    "wardrl/plots.py": "968279566314a5ab18a781f18d2e719d904f3991bb9fe542c23c38c9dc2cce41",
+    "wardrl/policy.py": "228fcacd7bd405723a5657ed20321007ab2eba65ab68315de6d071f7b124d51b",
+    "wardrl/gateway.py": "533162a563c8d575177153bcd430e7ab568af58bc4aad4b86547edbc28693046",
+    "wardrl/learning.py": "7f41e07b5537d856d6b66991926533ff1b5e7d53b813306787c15d118d452919",
+    "wardrl/ward_sim.py": "c7304843ac6bb8809cfe0697c58c91204dd734cd6956e9f84233a9388276cb9f",
+    "wardrl/logging_utils.py": "386e8c9af21a439e8d2ce9adc914c135ea4ade8ebaa454d692f419a9be0bdd9d",
+    "wardrl/cli.py": "43bba67a5665dc81b8e1deed5116746516b09a660ea4b4d9323143f42f0027a4",
+    "wardrl/baselines.py": "20c81faefdf1b0ba6144e757a456de1aeb561517ae2f52fa027ec3b83530bdce",
+    "wardrl/ris.py": "03b8e706dc79239ab626ff25bef5d0943a7e8a9cb17f07a50dba4e48ee700c41",
+    "wardrl/geometry.py": "e2801c100fef1a305cd6d8e0e29fc8499d3606202be795991352b6bcf8ceec48",
+    "wardrl/energy.py": "2270d6e528d075ecf9b16ed97269b8cc1969531491cffda2c490a70b00f4fff5",
+    "wardrl/detector.py": "91df3eae5333cda3ca8e832fa9e8345d28aa24be89a0b9857c81fdb2f26a2cd2",
+    "wardrl/mac.py": "6c6bd6e700a0d5ef16e27da232a920e8ba03c18276050c314468bfe1304f04da",
+    "wardrl/rectenna.py": "3a8228f2342f8b417b4227d63f307022e898cb5bc2483c37bab30eb2e793943a",
+    "wardrl/ledger.py": "3de05eb116584e8253da2fc4f3b2cfddadaf28e1ac977b086c3ab66181c0ffc8",
+    "wardrl/topology.py": "086550b211614dcb4fdc3aca8377d8734981b9484df50204614f039387a0d117",
+    "wardrl/config.py": "a2103d88c771cd7079fc41fcceda7fe3cadb6cd217286f45e61e71f3f2890ed9",
+    "wardrl/event_engine.py": "033770799eaf34f22c240bf44b6c149abf7daddb57be1727c6564904c32939f4",
+    "wardrl/backhaul.py": "3a1d43a08f8cf7084a9290ac8d590c7060f63fa8ddfb12da7caf4426c55ed411",
+    "wardrl/server.py": "41e1b68e86c351d98891c28b36aa9a6d91d6cab2194f9adab7ef7a3dd58bcaf8",
+    "wardrl/gpu_smoke.py": "bbc08487aa46c55843c4a8d31a46214113f1e8736fffdaa4899aa78cb8de1b3e",
+    "wardrl/readiness.py": "d8ddd6cbdeaeb3b376765c11644b494073272cd8f170bca718f7094dc57d9a71",
+    "wardrl/channel.py": "ca6aa400118ed7e10dea36fdc840e852a6d879536d01def882ecd885add3b4ff",
+    "wardrl/checkpointing.py": "f8430f8c7ae31a154bc13336a7578a036fdf2d6ce4564838232eb99e9c0cba72",
+    "wardrl/__init__.py": "13819b65d974c08726f64a75e0aa358a80dc3623160173bd088ee2df3b45f17a",
+    "wardrl/research/radio.py": "d7d01df241570f3159d885edea12a3f3861539bfbc5ed66018346ccfe759e175",
+    "wardrl/research/metrics.py": "13bc2c1184f93c1a56bfe16e98de163426b917cf8e192a06a4b2cd7d517cfa75",
+    "wardrl/research/qualification_plot.py": "d8790e7c7d4bc3dcb5e458228504df72af4187ff4e44a037b353cc23708461db",
+    "wardrl/research/study.py": "6bae53abbd7e47c1263e387286ac950c0f164d83ced6b73a258a5b1a1523d0fc",
+    "wardrl/research/fixture.py": "783739553b32687e5dbc61c380e1d795c0d395a6f69ac32916f1ef74b5b84c1b",
+    "wardrl/research/qualify.py": "ea403853b04b75756510e86da721e33d8dc231340c3e2890546ca120f35ca349",
+    "wardrl/research/sim.py": "9a27cae6f388adf12a2903675fa01859febad9b4e95df41a6233d7c0c01222ab",
+    "wardrl/research/recurrent.py": "1ae59395536cbdda4bfc372822c5daeea4526907cfc9082d51d034f3ba82bc8f",
+    "wardrl/research/workload.py": "82832ba0ea11b98e04936f04fff4b547de5375d5a1d2be611dae21f77ed5b7ac",
+    "wardrl/research/development.py": "9a84d765b39150235ffe9fbdbcae33bfc2c8147b8e69c256958cce024af1a0cb",
+    "wardrl/research/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "wardrl/research/arms.py": "d9006991b84b2af2e1d62e8acebe7941e1e3d661768b429d814a39ff96730f0a"
+  },
+  "config_hash": "34839bed34966aeffe7dc5b32c012c6742105eb868c49f5fa184a8d1f33b94ad",
+  "mode": "smoke",
+  "runs": [
+    {
+      "arm": "A",
+      "update": 0,
+      "seed": 5100000,
+      "error": 0.0,
+      "losses": {
+        "actor_loss": -0.06262576580047607,
+        "critic_loss": 1.919866919517517,
+        "actor_grad": 0.6155540347099304,
+        "critic_grad": 0.8462669253349304
+      },
+      "actor_changed": true,
+      "critic_changed": true,
+      "resumed": false,
+      "checkpoint": {
+        "path": "outputs/study-cpu-6l1jtnxj/A-0.pt",
+        "sha256": "3c1e06fd04721e10b2a0368c7590a5db15d84c9974b395377bcd10bdd2c4e3b7",
+        "bytes": 308238
+      }
+    },
+    {
+      "arm": "A",
+      "update": 1,
+      "seed": 5100001,
+      "error": 0.0,
+      "losses": {
+        "actor_loss": -0.06270458549261093,
+        "critic_loss": 1.8691613674163818,
+        "actor_grad": 0.6061849594116211,
+        "critic_grad": 0.8132603764533997
+      },
+      "actor_changed": true,
+      "critic_changed": true,
+      "resumed": true,
+      "checkpoint": {
+        "path": "outputs/study-cpu-6l1jtnxj/A-1.pt",
+        "sha256": "a6e3febca0d579ba5d082fffd554e50a9fd09fe3e338b82cf862cb18e278269a",
+        "bytes": 308238
+      }
+    },
+    {
+      "arm": "B",
+      "update": 0,
+      "seed": 5100000,
+      "error": 0.0,
+      "losses": {
+        "actor_loss": -0.06336592882871628,
+        "critic_loss": 1.9184017181396484,
+        "actor_grad": 0.6891055703163147,
+        "critic_grad": 1.0345330238342285
+      },
+      "actor_changed": true,
+      "critic_changed": true,
+      "resumed": false,
+      "checkpoint": {
+        "path": "outputs/study-cpu-6l1jtnxj/B-0.pt",
+        "sha256": "fb070634f2fcd7c54dbcba4abf28e530755d95fb7bd50a1ffcf763a73cd712c8",
+        "bytes": 308238
+      }
+    },
+    {
+      "arm": "B",
+      "update": 1,
+      "seed": 5100001,
+      "error": 0.0,
+      "losses": {
+        "actor_loss": -0.06308678537607193,
+        "critic_loss": 1.8870868682861328,
+        "actor_grad": 0.6833535432815552,
+        "critic_grad": 0.9565415978431702
+      },
+      "actor_changed": true,
+      "critic_changed": true,
+      "resumed": true,
+      "checkpoint": {
+        "path": "outputs/study-cpu-6l1jtnxj/B-1.pt",
+        "sha256": "d2eb7cdd4af3d79c9b5680c5a46817bdd6cca56c6f24cd9ff5d6a2aad01116d4",
+        "bytes": 308238
+      }
+    },
+    {
+      "arm": "C",
+      "update": 0,
+      "seed": 5100000,
+      "error": 0.0,
+      "losses": {
+        "actor_loss": -0.08189385384321213,
+        "critic_loss": 1.9198706150054932,
+        "actor_grad": 0.6652965545654297,
+        "critic_grad": 0.8462672233581543
+      },
+      "actor_changed": true,
+      "critic_changed": true,
+      "resumed": false,
+      "checkpoint": {
+        "path": "outputs/study-cpu-6l1jtnxj/C-0.pt",
+        "sha256": "bc2c12df8dde2c6a5b0998cb4672c824e706a462e59479239f503416a3b2513a",
+        "bytes": 308238
+      }
+    },
+    {
+      "arm": "C",
+      "update": 1,
+      "seed": 5100001,
+      "error": 0.0,
+      "losses": {
+        "actor_loss": -0.08120110630989075,
+        "critic_loss": 1.8691734075546265,
+        "actor_grad": 0.663596510887146,
+        "critic_grad": 0.8132626414299011
+      },
+      "actor_changed": true,
+      "critic_changed": true,
+      "resumed": true,
+      "checkpoint": {
+        "path": "outputs/study-cpu-6l1jtnxj/C-1.pt",
+        "sha256": "55c528b33daaa9d16981bcb8f300a525e2fb707ad9f72aceda18b77ab3de4059",
+        "bytes": 308238
+      }
+    },
+    {
+      "arm": "D",
+      "update": 0,
+      "seed": 5100000,
+      "error": 0.0,
+      "losses": {
+        "actor_loss": -0.08254333585500717,
+        "critic_loss": 1.9183917045593262,
+        "actor_grad": 0.752804160118103,
+        "critic_grad": 1.0345230102539062
+      },
+      "actor_changed": true,
+      "critic_changed": true,
+      "resumed": false,
+      "checkpoint": {
+        "path": "outputs/study-cpu-6l1jtnxj/D-0.pt",
+        "sha256": "75dab73e4421310d4c7a35089104bc355f92911e6f20a9eef0b5cf998a6cbf96",
+        "bytes": 308238
+      }
+    },
+    {
+      "arm": "D",
+      "update": 1,
+      "seed": 5100001,
+      "error": 0.0,
+      "losses": {
+        "actor_loss": -0.08156370371580124,
+        "critic_loss": 1.8871630430221558,
+        "actor_grad": 0.7532513737678528,
+        "critic_grad": 0.9569599628448486
+      },
+      "actor_changed": true,
+      "critic_changed": true,
+      "resumed": true,
+      "checkpoint": {
+        "path": "outputs/study-cpu-6l1jtnxj/D-1.pt",
+        "sha256": "1d64c822cdcf816acdc0b4b7a070b098a33280d5c94ff2c777b0794da7cacca7",
+        "bytes": 308238
+      }
+    }
+  ],
+  "status": "passed"
+}

@@ -1,0 +1,3 @@
+file,source,arm,config_hash,seed,uncertainty,command
+coordination_and_ris_controls.png,../report.json,A B C D and RIS controls,e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f,42,single deterministic fixture,python -m wardrl.research.qualification_plot outputs/qualification-iinvpnjd
+coordination_and_ris_controls.pdf,../report.json,A B C D and RIS controls,e3c84fb38e20685b0a5d3f22e327e274d8cb1926d9dce7b47b4414c71022c80f,42,single deterministic fixture,python -m wardrl.research.qualification_plot outputs/qualification-iinvpnjd

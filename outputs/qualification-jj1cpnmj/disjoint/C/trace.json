@@ -1,0 +1,33 @@
+{
+  "events": [
+    {
+      "event_id": 1,
+      "patient_id": 1,
+      "stream_id": 4,
+      "onset_us": 0,
+      "deadline_us": 200000
+    },
+    {
+      "event_id": 2,
+      "patient_id": 8,
+      "stream_id": 32,
+      "onset_us": 0,
+      "deadline_us": 200000
+    }
+  ],
+  "initial_j": {},
+  "epochs": 4,
+  "seed": 42,
+  "blocker": {
+    "lo": [
+      9.8,
+      3.5,
+      0.0
+    ],
+    "hi": [
+      10.2,
+      3.8,
+      2.5
+    ]
+  }
+}

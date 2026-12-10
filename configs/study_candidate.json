@@ -1,0 +1,16 @@
+{
+  "scope": "Synthetic ward sensitivity study. Hospital joint operating distribution unavailable.",
+  "ward_profile": "configs/synthetic_v0_stress.yaml",
+  "epoch_count": 8,
+  "updates": 500,
+  "ppo_epochs": 2,
+  "chunk": 4,
+  "training_seeds": [5100,5101,5102,5103,5104],
+  "validation_seeds": [6100,6115],
+  "test_seeds": [990000,990199],
+  "development_seeds": [4200,4231],
+  "conditions": "Three simultaneous events. Sample one patient per serving AP from the split. Place an existing-size body box midway along AP2 event patient's direct segment on half of traces. Balanced by seed modulo 4: quiet, -55, -53 and -51 dBm full-band external interference at AP2. This repeats the previously disclosed diagnostic levels, not an empirical prevalence estimate. Rotate blockage independently by blocks of four seeds. AP3 event patient starts at 0.05003 J every fourth group of eight seeds, other devices 0.2 J. Original 10 uW threshold.",
+  "models": "Shared recurrent actor, centralized critic, fixed update count, final checkpoint, no hyperparameter search; each arm trained separately.",
+  "primary": "Paired fraction of true events first received by absolute deadline. Report all seeds, plus paired trace and training-seed cluster bootstrap 95% percentile intervals and all five prespecified factorial contrasts.",
+  "secondary": "Routine integral AoI, worst patient, outages, stored DC by gateway, interference, RF and gateway energy, payload bytes, actual bandwidth and airtime. Baselines deadline, four, eight and fixed panel. Never use test seeds for tuning."
+}

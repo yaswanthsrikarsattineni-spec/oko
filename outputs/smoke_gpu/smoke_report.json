@@ -1,0 +1,51 @@
+{
+  "seed": 0,
+  "config_hash": "ca0747133be14251c4066e81639b07d13a12ca8769241a67b45c130b3003e407",
+  "backend": "cuda",
+  "device": "cuda",
+  "gpu_identity": "NVIDIA GeForce RTX 3050 A Laptop GPU",
+  "gpu_memory_gib": 3.7,
+  "code_fingerprint": {
+    "python": "3.11.18",
+    "torch": "2.6.0+cu124",
+    "cuda_runtime": "12.4",
+    "numpy": "1.26.4",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43"
+  },
+  "update_count": 16,
+  "checks": {
+    "model_on_gpu": true,
+    "weight_changed": true,
+    "update_count": 16,
+    "loss_metric_available": true,
+    "finite_loss": true,
+    "nonzero_grad": true,
+    "finite_grads": true,
+    "resume_ok": true,
+    "deterministic_replay": true,
+    "full_topology": {
+      "agents": 3,
+      "gateways": 30,
+      "streams": 120,
+      "panels": 2,
+      "obs_dim": 89,
+      "action_mask_len": 27
+    }
+  },
+  "preflight": {
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 3050 A Laptop GPU",
+    "gpu_memory_gib": 3.7,
+    "gpu_capability": "8.9",
+    "gradient_flowed": true
+  },
+  "checkpoint_path": "/home/yaswanth-srikar-sattineni/ward-rl/outputs/smoke_gpu/ckpt_final.pt",
+  "wall_clock_seconds": 1.04,
+  "train_result": {
+    "profile": "gpu_smoke",
+    "update_count": 16,
+    "step_count": 128,
+    "checkpoint": "/home/yaswanth-srikar-sattineni/ward-rl/outputs/smoke_gpu/ckpt_final.pt",
+    "wall_seconds": 1.03
+  }
+}

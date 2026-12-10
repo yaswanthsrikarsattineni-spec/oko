@@ -1,0 +1,93 @@
+{
+  "profile_name": "full_v1",
+  "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "train_patients": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "per_seed": [
+    {
+      "seed": 10,
+      "status": "complete",
+      "profile": "full_v1",
+      "run_dir": "outputs/runs_stress_v2/full_v1_seed10_20261209T234843Z",
+      "update_count": 500,
+      "step_count": 100000,
+      "cumulative_reward": 37715.34084999984,
+      "final_checkpoint": "outputs/runs_stress_v2/full_v1_seed10_20261209T234843Z/ckpt_update_00500.pt",
+      "wall_seconds": 630.04,
+      "resumed_from": null
+    },
+    {
+      "seed": 11,
+      "status": "complete",
+      "profile": "full_v1",
+      "run_dir": "outputs/runs_stress_v2/full_v1_seed11_20261209T235913Z",
+      "update_count": 500,
+      "step_count": 100000,
+      "cumulative_reward": 79467.24837500328,
+      "final_checkpoint": "outputs/runs_stress_v2/full_v1_seed11_20261209T235913Z/ckpt_update_00500.pt",
+      "wall_seconds": 615.91,
+      "resumed_from": null
+    },
+    {
+      "seed": 12,
+      "status": "complete",
+      "profile": "full_v1",
+      "run_dir": "outputs/runs_stress_v2/full_v1_seed12_20261210T000929Z",
+      "update_count": 500,
+      "step_count": 100000,
+      "cumulative_reward": 79430.84522500401,
+      "final_checkpoint": "outputs/runs_stress_v2/full_v1_seed12_20261210T000929Z/ckpt_update_00500.pt",
+      "wall_seconds": 617.31,
+      "resumed_from": null
+    },
+    {
+      "seed": 13,
+      "status": "complete",
+      "profile": "full_v1",
+      "run_dir": "outputs/runs_stress_v2/full_v1_seed13_20261210T001946Z",
+      "update_count": 500,
+      "step_count": 100000,
+      "cumulative_reward": 79235.0020916707,
+      "final_checkpoint": "outputs/runs_stress_v2/full_v1_seed13_20261210T001946Z/ckpt_update_00500.pt",
+      "wall_seconds": 613.36,
+      "resumed_from": null
+    },
+    {
+      "seed": 14,
+      "status": "complete",
+      "profile": "full_v1",
+      "run_dir": "outputs/runs_stress_v2/full_v1_seed14_20261210T003000Z",
+      "update_count": 500,
+      "step_count": 100000,
+      "cumulative_reward": 77632.83127500302,
+      "final_checkpoint": "outputs/runs_stress_v2/full_v1_seed14_20261210T003000Z/ckpt_update_00500.pt",
+      "wall_seconds": 715.99,
+      "resumed_from": null
+    }
+  ],
+  "grand_wall_seconds": 3192.64
+}

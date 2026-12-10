@@ -1,0 +1,11 @@
+{
+  "run_id": "lost_ack_duplicate_seed0",
+  "files": {
+    "transmissions": "transmissions.parquet",
+    "receipts": "receipts.parquet"
+  },
+  "counts": {
+    "transmissions": 92,
+    "receipts": 92
+  }
+}
